@@ -1,4 +1,4 @@
-Welcome to the AwakeMUD wiki!
+Welcome to the AwakeMUD Community Edition wiki!
 
 For OLC questions, please view the (somewhat outdated) build guide at:
 http://z7.invisionfree.com/Bug_City_MUD/index.php?showtopic=32.
