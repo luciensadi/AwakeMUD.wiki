@@ -51,6 +51,8 @@ Credit goes to the original authors.
 
 [[PAGE|PAGE]]
 
+[[PARDON|PARDON]]
+
 [[POSSESS|POSSESS]]
 
 [[REDIT|REDIT]]
