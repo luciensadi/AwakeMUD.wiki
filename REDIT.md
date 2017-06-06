@@ -72,7 +72,7 @@ This is the TN required to bypass the door.
 7) **Material Type**  
 This allows you to select the material the door is made of. This is used in breakage tests.
 
-8)**Barrier Rating**  
+8) **Barrier Rating**  
 This allows you to select the barrier rating of the door. This is used in breakage tests.
 
 9) **Hidden Rating**  
