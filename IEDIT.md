@@ -64,4 +64,4 @@ i) **Item extra descriptions**
 Please refer to the Building Guide.
 
 ## See also
-[[MEDIT|MEDIT],[[REDIT|REDIT]]
+[[MEDIT|MEDIT]],[[REDIT|REDIT]]
