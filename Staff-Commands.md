@@ -61,11 +61,21 @@ Credit goes to the original authors.
 
 [[PURGE|PURGE]]
 
+[[REBOOT|REBOOT]]
+
 [[REDIT|REDIT]]
+
+[[RESTORE|RESTORE]]
 
 [[RETURN|RETURN]]
 
 [[SEND|SEND]]
+
+[[SET|SET]]
+
+[[SHOW|SHOW]]
+
+[STAT|STAT]]
 
 [[TELEPORT|TELEPORT]]
 
