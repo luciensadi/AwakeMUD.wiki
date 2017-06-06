@@ -12,4 +12,4 @@ Anyone in the room with the abilit to perceive astrally would see:
 An intense aura of despair pervades the area.
 
 ## See also
-GAECHO, GECHO, ZECHO, ECHO, ZAECHO
+[[GAECHO|GAECHO]], [[GECHO|GECHO]], [[ZECHO|ZECHO]], [[ECHO|ECHO]], [[ZAECHO|ZAECHO]]
