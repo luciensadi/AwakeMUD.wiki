@@ -1,1 +1,1 @@
-# Available commands for stuff on AwakeMUD
+# Available commands for staff on AwakeMUD
