@@ -197,3 +197,9 @@ This flag has no lighting effect; rather, this flag causes the streetlight-turni
 
 **TUNNEL**  
 This flag makes it so that only two characters / NPCs can be in the room at a time.
+
+## Example
+Please refer to the building guide.
+
+## See also
+[[IEDIT|IEDIT]], [[MEDIT|MEDIT]]
