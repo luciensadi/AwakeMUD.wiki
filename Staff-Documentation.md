@@ -1,3 +1,3 @@
 [[Staff Commands|Staff Commands]]
 
-[Staff Guides|Staff Guides]]
+[[Staff Guides|Staff Guides]]
