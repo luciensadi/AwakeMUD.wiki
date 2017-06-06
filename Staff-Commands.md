@@ -75,6 +75,12 @@ Credit goes to the original authors.
 
 [[SHOW|SHOW]]
 
+[[SHUTDOWN|SHUTDOWN]]
+
+[SLOWNS|SLOWNS]]
+
+[[SNOOP|SNOOP]]
+
 [[STAT|STAT]]
 
 [[TELEPORT|TELEPORT]]
