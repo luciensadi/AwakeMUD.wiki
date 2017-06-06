@@ -7,3 +7,5 @@ You may also find the forum community Staff Documentation Project useful:
 http://awakenedworlds.net/boards/viewtopic.php?t=194
 
 A test/dev port is available at mudtest.mooo.com port 4000. It's running on a Raspberry Pi 2, so you'll have to forgive any lagginess.
+
+[Staff Documentation (incomplete)](https://github.com/luciensadi/AwakeMUD/wiki/Staff-Documentation)
