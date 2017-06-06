@@ -25,4 +25,4 @@ text is displayed:
 You try, but the mind-numbing cold prevents you...
 
 ## See also
-THAW
+[[THAW|THAW]]
