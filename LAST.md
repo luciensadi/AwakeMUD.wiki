@@ -7,7 +7,7 @@ their site name, and their ID number.
 
 ## Example
 `last Puppet`  
-`[    2] [ 1] puppet       : localhost          : Mon Jun  5 14:00:01 2017`
+[    2] [ 1] puppet       : localhost          : Mon Jun  5 14:00:01 2017
 
 ## See also
 No related topics.
