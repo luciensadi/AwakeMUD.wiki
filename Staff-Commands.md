@@ -7,7 +7,7 @@ This content was compiled from the following sources:
 
 Credit goes to the original authors.
 
-## Commands available to staff on AwakeMUD
+## Commands available to staff on AwakeMUD CE
 
 [[AECHO|AECHO]]
 
