@@ -1,10 +1,8 @@
 This content was compiled from the following sources:
 
-[Circlemud Admin Guide](http://www.circlemud.org/pub/CircleMUD/3.x/uncompressed/circle-3.1/doc/admin.pdf)
-[Circlemud Wizard Commands](http://www.circlemud.org/pub/CircleMUD/3.x/uncompressed/circle-3.1/doc/wizhelp.pdf)
-
-[Awakenedworlds Staff Documentation Project](http://awakenedworlds.net/boards/viewtopic.php?t=194)
-
+[Circlemud Admin Guide](http://www.circlemud.org/pub/CircleMUD/3.x/uncompressed/circle-3.1/doc/admin.pdf)  
+[Circlemud Wizard Commands](http://www.circlemud.org/pub/CircleMUD/3.x/uncompressed/circle-3.1/doc/wizhelp.pdf)  
+[Awakenedworlds Staff Documentation Project](http://awakenedworlds.net/boards/viewtopic.php?t=194)  
 [Bug City - The Definitive Builder's Guide](http://z7.invisionfree.com/Bug_City_MUD/index.php?showtopic=32.)
 
 Credit goes to the original authors.
