@@ -1,1 +1,3 @@
-Staff documentation goes here
+[[Staff Commands|Staff Commands]]
+
+[Staff Guides|Staff Guides]]
