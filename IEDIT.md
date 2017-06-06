@@ -59,3 +59,9 @@ This field is used to apply bonuses and penalties to the character when equippin
 
 i) **Item extra descriptions**
   You can set extra descriptions here, specifying their keywords and the desc they print.
+
+## Example
+Please refer to the Building Guide.
+
+## See also
+[[MEDIT|MEDIT],[[REDIT|REDIT]]
