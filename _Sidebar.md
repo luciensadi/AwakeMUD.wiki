@@ -1,3 +1,4 @@
 * [[Home|Home]]
   * [[Staff Documentation|Staff Documentation]]
-  * [[Staff Guides|Staff Guides]]
+    * [[Staff Commands|Staff Commands]]
+    * [[Staff Guides|Staff Guides]]
