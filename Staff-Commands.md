@@ -1,0 +1,1 @@
+# Available commands for stuff on AwakeMUD
