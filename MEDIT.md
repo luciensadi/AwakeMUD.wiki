@@ -66,7 +66,7 @@ This allows you to set the movement text of the NPC. This functions much like pl
 r) **Faction Information**  
 This field allows you to set the allegiance of the NPC. Characters who help or harm this NPC will have their reputation within the faction network modified accordingly.
 
-## Mob Flags
+### Mob Flags
 **!BLIND**  
 This legacy flag has no effect.
 
@@ -163,7 +163,7 @@ This legacy flag has no effect.
 **WIMPY**  
 This NPC will flee if its health gets too low.
 
-## Affected Flags
+### Affected Flags
 **Acid**  
 This flag is applied by acid-based spells; do not set.
 
