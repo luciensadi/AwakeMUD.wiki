@@ -7,9 +7,7 @@ Outputs `<message>` to the astral plane of a room.
 ## Example
 `aecho An intense aura of despair pervades the area.`
 
-
 Anyone in the room with the abilit to perceive astrally would see:
-
 
 An intense aura of despair pervades the area.
 
