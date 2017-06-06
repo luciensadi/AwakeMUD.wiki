@@ -53,6 +53,10 @@ Credit goes to the original authors.
 
 [[PARDON|PARDON]]
 
+[[POOFIN|POOFIN]]
+
+[[POOFOUT|POOFOUT]]
+
 [[POSSESS|POSSESS]]
 
 [[REDIT|REDIT]]
