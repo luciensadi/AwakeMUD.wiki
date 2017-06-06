@@ -75,7 +75,7 @@ Credit goes to the original authors.
 
 [[SHOW|SHOW]]
 
-[STAT|STAT]]
+[[STAT|STAT]]
 
 [[TELEPORT|TELEPORT]]
 
