@@ -1,4 +1,4 @@
-# Available commands for staff on AwakeMUD
+# Commands available to staff on AwakeMUD
 
 [[AECHO|AECHO]]
 
