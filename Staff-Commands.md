@@ -91,8 +91,20 @@ Credit goes to the original authors.
 
 [[TRANS|TRANS]]
 
+[[UNAFFECT|UNAFFECT]]
+
 [[UNBAN|UNBAN]]
+
+[[UPTIME|UPTIME]]
+
+[[USERS|USERS]]
+
+[[VNUM|VNUM]]
+
+[[WT|WT]]
 
 [[ZAECHO|ZAECHO]]
 
 [[ZECHO|ZECHO]]
+
+[[ZRESET|ZRESET]]
