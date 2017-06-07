@@ -77,9 +77,11 @@ Credit goes to the original authors.
 
 [[SHUTDOWN|SHUTDOWN]]
 
-[SLOWNS|SLOWNS]]
+[[SLOWNS|SLOWNS]]
 
 [[SNOOP|SNOOP]]
+
+[[SPELLSET|SPELLSET]]
 
 [[STAT|STAT]]
 
