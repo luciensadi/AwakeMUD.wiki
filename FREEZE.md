@@ -1,5 +1,5 @@
 ## Usage
-`freeze <Player>`
+`freeze <player>`
 
 ## Description
 The `freeze` command is used to freeze a player in place, essentially preventing
