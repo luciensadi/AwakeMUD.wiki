@@ -1,5 +1,5 @@
 ## Usage
-`last <Player>`
+`last <player>`
 
 ## Description
 The `last` command is used to check  the last time a person logged on,
