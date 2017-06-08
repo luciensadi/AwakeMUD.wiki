@@ -1,5 +1,5 @@
 ## Usage
-`muteooc <Player>`
+`muteooc <player>`
 
 ## Description
 The `muteooc` command disables the OOC channel for a given player.
