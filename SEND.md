@@ -1,5 +1,5 @@
 ## Usage
-`send <Player> <message>`
+`send <player> <message>`
 
 ## Description
 Outputs `<message>` for <Player>.
