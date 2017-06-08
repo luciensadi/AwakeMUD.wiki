@@ -13,6 +13,7 @@ will drop on the ground and the player will lose their connection.
 
 ## Example
 `purge`
+
 `purge Puppet`
 
 ## See also
