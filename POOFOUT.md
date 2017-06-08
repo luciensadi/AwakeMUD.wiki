@@ -9,4 +9,4 @@ room.
 `poofout disappears into thin air.`
 
 ## Seel also
-[[POOFOUT|POOFOUT]]
+[[POOFIN|POOFIN]]
