@@ -1,5 +1,5 @@
 ## Usage
-`at <vnum> <Action>`
+`at <vnum> <action>`
 
 ## Description
 The `at` command is used to perform an action in a given room regardless whether
