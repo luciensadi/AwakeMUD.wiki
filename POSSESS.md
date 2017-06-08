@@ -1,5 +1,5 @@
 ## Usage
-`possess <Victim>`
+`possess <victim>`
 
 ## Description
 The `possess` command is used to possess a mob or player. While possessing someone any commands are
