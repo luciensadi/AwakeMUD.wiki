@@ -1,5 +1,5 @@
 ## Usage
-`page <player>|'all'> <message>
+`page <player>|'all'> <message>`
 
 ## Description
 The `page`command is used to send a message to another or all players in the game.
