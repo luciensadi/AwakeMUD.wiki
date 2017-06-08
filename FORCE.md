@@ -1,5 +1,5 @@
 ## Usage
-`force <Victim> <Command>`
+`force <victim> <command>`
 
 ## Description
 The `force` command is used to force a mob or player to execute a given command.
