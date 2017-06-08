@@ -1,10 +1,10 @@
 # AWARD
 
 ## Usage
-`award <Player> <Amount> <Reason>`
+`award <player> <pmount> <peason>`
 
 ## Description
-The `award` command is used to issue karma awards to players. `<Amount>` must be specified
+The `award` command is used to issue karma awards to players. `<pmount>` must be specified
 including the decimal value without the point. Hence, 500 awards 5.0 karma.
 
 ## Example
