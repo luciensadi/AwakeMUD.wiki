@@ -1,5 +1,5 @@
 ## Usage
-`trans <Player>`
+`trans <player>`
 
 ## Description
 The `trans` command is used to instantaneously transport a player to the
