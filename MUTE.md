@@ -1,5 +1,5 @@
 ## Usage
-`mute <Player>`
+`mute <player>`
 
 ## Description
 The `mute` command is used to silence a player, prohibiting them from using
