@@ -1,5 +1,5 @@
 ## Usage
-`teleport <Player> [ <mob name> | <object name> | <room vnum>]`
+`teleport <player> [ <mob name> | <object name> | <room vnum>]`
 
 ## Description
 The `teleport` command is used to instantaneously transport a Player
