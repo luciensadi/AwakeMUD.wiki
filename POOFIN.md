@@ -2,7 +2,7 @@
 `poofin <message>`
 
 ## Description
-The `poofin`command is used to set the message players see when the the issuer
+The `poofin` command is used to set the message players see when the the issuer
 uses the GOTO command. POOFIN with no argument resets your poofin to the default "appears with
 an ear-splitting bang."
 
