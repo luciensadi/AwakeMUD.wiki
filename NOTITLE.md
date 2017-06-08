@@ -1,5 +1,5 @@
 ## Usage
-`notitle <Player>`
+`notitle <player>`
 
 ## Description
 The `notitle` command is used to prohibt players from setting their
