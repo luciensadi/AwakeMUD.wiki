@@ -1,5 +1,5 @@
 ## Usage
-`thaw <Player>`
+`thaw <player>`
 
 ## Description
 The `thaw` command is used to unfreeze a previously frozen player.
