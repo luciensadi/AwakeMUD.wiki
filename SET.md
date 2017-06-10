@@ -87,6 +87,7 @@ Possible values:
 |blacklist|Sets a player's BLACKLIST flag.|
 
 ## Example
+`set Puppet olc on`
 
 ## See also
 No related topics
