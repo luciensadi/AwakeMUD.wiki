@@ -20,18 +20,18 @@ Possible values:
 |invstart|Sets whether players enters game wizinvis.|
 |title|Sets a player's title. Useless on mobs.|
 |afk|Toggles player's AFK flag. Useless on mobs.|
-|maxphysical|Sets maximum physical value for player or mob.|
-|maxmental|Set maximum mental value for player or mob.|
-|physical|Sets current physical value for player or mob.|
-|mental|Sets current mental value for player or mob.|
+|maxphysical|Sets maximum physical value.|
+|maxmental|Set maximum mental value.|
+|physical|Sets current physical value.|
+|mental|Sets current mental value.|
 |align|FIXME|
-|str||
-|ess||
-|int||
-|wil||
-|qui||
-|bod||
-|sex||
+|str|Sets Strength attribute.|
+|ess|Sets Essence value.|
+|int|Sets Intelligence attribute.|
+|wil|Sets Willpower attribute.|
+|qui|Sets Quickness attribute.|
+|bod|Sets Body attribute.|
+|sex|Sets gender. Possible values are male, female or neutral|
 |ballistic||
 |nuyen||
 |bank||
