@@ -53,7 +53,7 @@ Possible values:
 |deleted|Sets DELETED flag.|
 |nowizlist|FIXME -- Not implemented?|
 |loadroom|Sets the room  a player loads in.|
-|color|FIXME -- What's it doe?|
+|color|FIXME -- What's it do?|
 |idnum|FIXME -- Does nothing?|
 |passwd|FIXME -- Seems bugged.|
 |nodelete|Sets NODELETE flag.|
@@ -64,11 +64,11 @@ Possible values:
 |newbie|FIXME -- Seems bugged.|
 |skillpoints|Sets a player's skillpoints. useless on mobs.|
 |totem|Sets a player's totem. Expects numeric value. Works only on shamen.|
-|zone||
-|olc||
-|nostat||
-|pretitle||
-|whotitle||
+|zone|Sets a player's current OLC zone. Useless on mobs.|
+|olc|Sets OLC flag.|
+|nostat|FIXME -- What's it do?|
+|pretitle|Sets a player's pretitle. Useless on mobs.|
+|whotitle|Sets a player's whotitle. Useless on mobs.|
 |pker||
 |index||
 |tradition||
