@@ -63,7 +63,7 @@ Possible values:
 |impact|Sets Impact value.|
 |newbie|FIXME -- Seems bugged.|
 |skillpoints|Sets a player's skillpoints. useless on mobs.|
-|totem|Sets player's totem. Expects numeric value. Works only on shamen.|
+|totem|Sets a player's totem. Expects numeric value. Works only on shamen.|
 |zone||
 |olc||
 |nostat||
