@@ -69,25 +69,22 @@ Possible values:
 |nostat|FIXME -- What's it do?|
 |pretitle|Sets a player's pretitle. Useless on mobs.|
 |whotitle|Sets a player's whotitle. Useless on mobs.|
-|pker||
-|index||
-|tradition||
-|nosnoop||
-|holylight||
-|wanted||
-|authorize||
-|edcon||
-|notoriety||
-|pg||
-|rpe||
-|quest||
-|questor||
-|aspect||
-|helper||
-|blacklist||
-
-
-
+|pker|Sets a player's PKER flag. Useless on mobs.|
+|index|FIXME -- What's it do?|
+|tradition|Sets a player's magic tradition. Expects numeric value.|
+|nosnoop|Sets NOSNOOP flag.|
+|holylight|Sets HOLYLIGHT flag.|
+|wanted|Sets WANTED flag.|
+|authorize|FIXME -- What's it do?|
+|edcon|Sets the ability to edit rooms in connected zones.|
+|notoriety|Sets Notoriety value.|
+|pg|Not implemented.|
+|rpe|Sets RPE flag.|
+|quest|Sets a player's hired toggle.|
+|questor|Sets a player's questor toggle.|
+|aspect|Sets a player's aspect. Expects numeric value.|
+|helper|Sets a player's helper toggle.|
+|blacklist|Sets a player's BLACKLIST flag.|
 
 ## Example
 
