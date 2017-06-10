@@ -34,7 +34,7 @@ Possible values:
 |frozen|Sets FROZEN flag.|
 |helper|Sets a player's helper toggle.|
 |holylight|Sets HOLYLIGHT flag.|
-|hunger|"Sets HUNGER level ('off', 0 to 24)."|
+|hunger|Sets HUNGER level ('off', 0 to 24).|
 |idnum|FIXME -- Does nothing?|
 |impact|Sets Impact value.|
 |index|FIXME -- What's it do?|
