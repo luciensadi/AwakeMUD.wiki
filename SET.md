@@ -39,14 +39,14 @@ Possible values:
 |initdice|FIXME -- Seems bugged.|
 |initroll|FIXME -- Seems bugged.|
 |invis|Sets invisibility level.|
-|nohassle|Sets NOHASSLE flag. Aggressive mobs won't attack.|
+|nohassle|Sets NOHASSLE flag. FIXME -- What's it do?|
 |frozen|Sets FROZEN flag.|
 |karma|Sets Karma value. Value must include two decimals without the point.|
 |drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
 |hunger|Sets HUNGER level ('off', 0 to 24).|
 |thirst|Sets THIRST level ('off', 0 to 24).|
 |killer|Sets the KILLER flag. Useless on mobs.|
-|level||
+|level|Sets a player's level. Useless on mobs.|
 |room||
 |roomflag||
 |siteok||
