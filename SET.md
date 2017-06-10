@@ -36,12 +36,12 @@ Possible values:
 |nuyen|Sets nuyen in inventory.|
 |bank|Sets nuyen in bank account.|
 |reputation|Sets Reputation value.|
-|initdice||
-|initroll||
-|invis||
-|nohassle||
-|frozen||
-|karma||
+|initdice|FIXME -- Seems bugged.|
+|initroll|FIXME -- Seems bugged.|
+|invis|Sets invisibility level.|
+|nohassle|Sets NOHASSLE flag. Aggressive mobs won't attack.|
+|frozen|Sets FROZEN flag.|
+|karma|Sets Karma value. Value must include two decimals without the point|
 |drunk||
 |hunger||
 |thirst||
