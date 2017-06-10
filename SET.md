@@ -32,10 +32,10 @@ Possible values:
 |qui|Sets Quickness attribute.|
 |bod|Sets Body attribute.|
 |sex|Sets gender. Possible values are male, female or neutral|
-|ballistic||
-|nuyen||
-|bank||
-|reputation||
+|ballistic|Sets Ballistic value.|
+|nuyen|Sets nuyen in inventory.|
+|bank|Sets nuyen in bank account.|
+|reputation|Sets Reputation value.|
 |initdice||
 |initroll||
 |invis||
