@@ -17,14 +17,14 @@ Possible values:
 |Value|Description|
 |:---|:---|        
 |connlog|Works only on staff|
-|invstart|Sets whether players enters game wizinvis|
-|title||
-|afk||
-|maxphysical||
-|maxmental||
-|physical||
-|mental||
-|align||
+|invstart|Sets whether players enters game wizinvis.|
+|title|Sets a player's title. Useless on mobs.|
+|afk|Toggles player's AFK flag. Useless on mobs.|
+|maxphysical|Sets maximum physical value for player or mob.|
+|maxmental|Set maximum mental value for player or mob.|
+|physical|Sets current physical value for player or mob.|
+|mental|Sets current mental value for player or mob.|
+|align|FIXME|
 |str||
 |ess||
 |int||
