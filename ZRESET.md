@@ -3,7 +3,7 @@ zreset <zone | * | . >
 
 ## Description
 The `zreset` command is used to force a zone to reset.
-* resets all zones; . resets the zone the issuer is in.
+"*" resets all zones; "." resets the zone the issuer is in.
 
 ## Example
 `zreset 355`  
