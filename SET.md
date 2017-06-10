@@ -24,7 +24,7 @@ Possible values:
 |maxmental|Set maximum mental value.|
 |physical|Sets current physical value.|
 |mental|Sets current mental value.|
-|align|FIXME|
+|align|FIXME -- What's it do?|
 |str|Sets Strength attribute.|
 |ess|Sets Essence value.|
 |int|Sets Intelligence attribute.|
@@ -48,23 +48,23 @@ Possible values:
 |killer|Sets the KILLER flag. Useless on mobs.|
 |level|Sets a player's level. Useless on mobs.|
 |room|Sets current room. Works like teleport.|
-|roomflag||
-|siteok||
-|deleted||
-|nowizlist||
-|loadroom||
-|color||
-|idnum||
-|passwd||
-|nodelete||
-|cha||
-|mag||
-|rea||
-|impact||
-|newbie||
+|roomflag|FIXME -- What's it do?|
+|siteok|FIXME -- What's it do?|
+|deleted|Sets DELETED flag.|
+|nowizlist|FIXME -- Not implemented?|
+|loadroom|Sets the room  a player loads in.|
+|color|FIXME -- What's it doe?|
+|idnum|FIXME -- Does nothing?|
+|passwd|FIXME -- Seems bugged.|
+|nodelete|Sets NODELETE flag.|
+|cha|Sets Charisma attribute.|
+|mag|Sets Magic value.|
+|rea|Sets Reaction value.|
+|impact|Sets Impact value.|
+|newbie|FIXME -- Seems bugged.|
 |skillpoints||
 |totem||
-zone||
+|zone||
 |olc||
 |nostat||
 |pretitle||
