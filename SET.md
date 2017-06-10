@@ -58,7 +58,7 @@ Possible values:
 |passwd|FIXME -- Seems bugged.|
 |nodelete|Sets NODELETE flag.|
 |cha|Sets Charisma attribute.|
-|mag|Sets Magic value.|
+|mag|Sets Magic attribute. Value must include two decimals without the point.|
 |rea|Sets Reaction value.|
 |impact|Sets Impact value.|
 |newbie|FIXME -- Seems bugged.|
