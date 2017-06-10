@@ -62,7 +62,7 @@ Possible values:
 |rea|Sets Reaction value.|
 |impact|Sets Impact value.|
 |newbie|FIXME -- Seems bugged.|
-|skillpoints||
+|skillpoints|Sets a player's skillpoints. useless on mobs.|
 |totem||
 |zone||
 |olc||
