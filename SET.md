@@ -15,7 +15,7 @@ For toggled fields, the value must be ON, OFF, YES, or NO.
 Possible values:
 
 |Value|Description|
-|---|---|        
+|:---|:---|        
 |connlog|foobar|
 
 invstart
