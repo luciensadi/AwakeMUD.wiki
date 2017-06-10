@@ -5,10 +5,10 @@
 The `set` command is a staff member's Swiss Army knife. It is used to set dozens of aspects of
 characters, both players and mobiles.
 
-SET PLAYER forces set to look for a player and not a mobile; useful for
+`set <player>` forces set to look for a player and not a mobile; useful for
 players with lame names such as "guard".
 
-SET FILE lets you change players who are not logged on.
+`set <file>` lets you change players who are not logged on.
 
 For toggled fields, the value must be ON, OFF, YES, or NO.
 
