@@ -15,76 +15,76 @@ For toggled fields, the value must be ON, OFF, YES, or NO.
 Possible values:
 
 |Value|Description|
-|:---|:---|        
-|connlog|Toggles visibility of connlog. Works only on staff|
-|invstart|Sets whether players enters game wizinvis.|
-|title|Sets a player's title. Useless on mobs.|
+|:---|:---|
 |afk|Toggles player's AFK flag. Useless on mobs.|
-|maxphysical|Sets maximum physical value.|
-|maxmental|Set maximum mental value.|
-|physical|Sets current physical value.|
-|mental|Sets current mental value.|
 |align|FIXME -- What's it do?|
-|str|Sets Strength attribute.|
-|ess|Sets Essence value.|
-|int|Sets Intelligence attribute.|
-|wil|Sets Willpower attribute.|
-|qui|Sets Quickness attribute.|
-|bod|Sets Body attribute.|
-|sex|Sets gender. Possible values are 'male', 'female' or 'neutral'|
+|aspect|Sets a player's aspect. Expects numeric value.|
+|authorize|FIXME -- What's it do?|
 |ballistic|Sets Ballistic value.|
-|nuyen|Sets nuyen in inventory.|
 |bank|Sets nuyen in bank account.|
-|reputation|Sets Reputation value.|
+|blacklist|Sets a player's BLACKLIST flag.|
+|bod|Sets Body attribute.|
+|cha|Sets Charisma attribute.|
+|color|FIXME -- What's it do?|
+|connlog|Toggles visibility of connlog. Works only on staff|
+|deleted|Sets DELETED flag.|
+|drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
+|edcon|Sets the ability to edit rooms in connected zones.|
+|ess|Sets Essence value.|
+|frozen|Sets FROZEN flag.|
+|helper|Sets a player's helper toggle.|
+|holylight|Sets HOLYLIGHT flag.|
+|hunger|"Sets HUNGER level ('off', 0 to 24)."|
+|idnum|FIXME -- Does nothing?|
+|impact|Sets Impact value.|
+|index|FIXME -- What's it do?|
 |initdice|FIXME -- Seems bugged.|
 |initroll|FIXME -- Seems bugged.|
+|int|Sets Intelligence attribute.|
 |invis|Sets invisibility level.|
-|nohassle|Sets NOHASSLE flag. FIXME -- What's it do?|
-|frozen|Sets FROZEN flag.|
+|invstart|Sets whether players enters game wizinvis.|
 |karma|Sets Karma value. Value must include two decimals without the point.|
-|drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
-|hunger|Sets HUNGER level ('off', 0 to 24).|
-|thirst|Sets THIRST level ('off', 0 to 24).|
 |killer|Sets the KILLER flag. Useless on mobs.|
 |level|Sets a player's level. Useless on mobs.|
-|room|Sets current room. Works like teleport.|
-|roomflag|FIXME -- What's it do?|
-|siteok|FIXME -- What's it do?|
-|deleted|Sets DELETED flag.|
-|nowizlist|FIXME -- Not implemented?|
-|loadroom|Sets the room  a player loads in.|
-|color|FIXME -- What's it do?|
-|idnum|FIXME -- Does nothing?|
-|passwd|FIXME -- Seems bugged.|
-|nodelete|Sets NODELETE flag.|
-|cha|Sets Charisma attribute.|
+|loadroom|Sets the room a player loads in.|
 |mag|Sets Magic attribute. Value must include two decimals without the point.|
-|rea|Sets Reaction value.|
-|impact|Sets Impact value.|
+|maxmental|Set maximum mental value.|
+|maxphysical|Sets maximum physical value.|
+|mental|Sets current mental value.|
 |newbie|FIXME -- Seems bugged.|
-|skillpoints|Sets a player's skillpoints. useless on mobs.|
-|totem|Sets a player's totem. Expects numeric value. Works only on shamen.|
-|zone|Sets a player's current OLC zone. Useless on mobs.|
-|olc|Sets OLC flag.|
-|nostat|FIXME -- What's it do?|
-|pretitle|Sets a player's pretitle. Useless on mobs.|
-|whotitle|Sets a player's whotitle. Useless on mobs.|
-|pker|Sets a player's PKER flag. Useless on mobs.|
-|index|FIXME -- What's it do?|
-|tradition|Sets a player's magic tradition. Expects numeric value.|
+|nodelete|Sets NODELETE flag.|
+|nohassle|Sets NOHASSLE flag. FIXME -- What's it do?|
 |nosnoop|Sets NOSNOOP flag.|
-|holylight|Sets HOLYLIGHT flag.|
-|wanted|Sets WANTED flag.|
-|authorize|FIXME -- What's it do?|
-|edcon|Sets the ability to edit rooms in connected zones.|
+|nostat|FIXME -- What's it do?|
 |notoriety|Sets Notoriety value.|
+|nowizlist|FIXME -- Not implemented?|
+|nuyen|Sets nuyen in inventory.|
+|olc|Sets OLC flag.|
+|passwd|FIXME -- Seems bugged.|
 |pg|Not implemented.|
-|rpe|Sets RPE flag.|
+|physical|Sets current physical value.|
+|pker|Sets a player's PKER flag. Useless on mobs.|
+|pretitle|Sets a player's pretitle. Useless on mobs.|
 |quest|Sets a player's hired toggle.|
 |questor|Sets a player's questor toggle.|
-|aspect|Sets a player's aspect. Expects numeric value.|
-|helper|Sets a player's helper toggle.|
-|blacklist|Sets a player's BLACKLIST flag.|
+|qui|Sets Quickness attribute.|
+|rea|Sets Reaction value.|
+|reputation|Sets Reputation value.|
+|room|Sets current room. Works like teleport.|
+|roomflag|FIXME -- What's it do?|
+|rpe|Sets RPE flag.|
+|sex|"Sets gender. Possible values are 'male', 'female' or 'neutral'"|
+|siteok|FIXME -- What's it do?|
+|skillpoints|Sets a player's skillpoints. useless on mobs.|
+|str|Sets Strength attribute.|
+|thirst|"Sets THIRST level ('off', 0 to 24)."|
+|title|Sets a player's title. Useless on mobs.|
+|totem|Sets a player's totem. Expects numeric value. Works only on shamen.|
+|tradition|Sets a player's magic tradition. Expects numeric value.|
+|wanted|Sets WANTED flag.|
+|whotitle|Sets a player's whotitle. Useless on mobs.|
+|wil|Sets Willpower attribute.|
+|zone|Sets a player's current OLC zone. Useless on mobs.| 
 
 ## Example
 `set Puppet olc on`
