@@ -47,7 +47,7 @@ Possible values:
 |thirst|Sets THIRST level ('off', 0 to 24).|
 |killer|Sets the KILLER flag. Useless on mobs.|
 |level|Sets a player's level. Useless on mobs.|
-|room||
+|room|Sets current room. Works like teleport.|
 |roomflag||
 |siteok||
 |deleted||
