@@ -45,7 +45,7 @@ Possible values:
 |drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
 |hunger|Sets HUNGER level ('off', 0 to 24).|
 |thirst|Sets THIRST level ('off', 0 to 24).|
-|killer||
+|killer|Sets the KILLER flag. Useless on mobs.|
 |level||
 |room||
 |roomflag||
