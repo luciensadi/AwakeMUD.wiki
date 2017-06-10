@@ -4,7 +4,7 @@
 `award <player> <pmount> <peason>`
 
 ## Description
-The `award` command is used to issue karma awards to players. `<pmount>` must be specified
+The `award` command is used to issue karma awards to players. `<amount>` must be specified
 including the decimal value without the point. Hence, 500 awards 5.0 karma.
 
 ## Example
