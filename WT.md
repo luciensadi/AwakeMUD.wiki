@@ -5,7 +5,7 @@
 The `wt` command is used to communicate on the staff-only channel.
 
 ## Example
-`wt Damn these mortals.`
+`wt We have an awesome playerbase!`
 
 ## See also
 No related topics.
