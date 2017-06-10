@@ -101,6 +101,8 @@ Credit goes to the original authors.
 
 [[VNUM|VNUM]]
 
+[[VSTAT|VSTAT]]
+
 [[WT|WT]]
 
 [[ZAECHO|ZAECHO]]
