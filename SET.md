@@ -16,7 +16,7 @@ Possible values:
 
 |Value|Description|
 |:---|:---|        
-|connlog|Works only on staff|
+|connlog|Toggles visibility of connlog. Works only on staff|
 |invstart|Sets whether players enters game wizinvis.|
 |title|Sets a player's title. Useless on mobs.|
 |afk|Toggles player's AFK flag. Useless on mobs.|
@@ -31,7 +31,7 @@ Possible values:
 |wil|Sets Willpower attribute.|
 |qui|Sets Quickness attribute.|
 |bod|Sets Body attribute.|
-|sex|Sets gender. Possible values are male, female or neutral|
+|sex|Sets gender. Possible values are 'male', 'female' or 'neutral'|
 |ballistic|Sets Ballistic value.|
 |nuyen|Sets nuyen in inventory.|
 |bank|Sets nuyen in bank account.|
@@ -41,8 +41,8 @@ Possible values:
 |invis|Sets invisibility level.|
 |nohassle|Sets NOHASSLE flag. Aggressive mobs won't attack.|
 |frozen|Sets FROZEN flag.|
-|karma|Sets Karma value. Value must include two decimals without the point|
-|drunk||
+|karma|Sets Karma value. Value must include two decimals without the point.|
+|drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
 |hunger||
 |thirst||
 |killer||
