@@ -13,6 +13,7 @@ players with lame names such as "guard".
 For toggled fields, the value must be ON, OFF, YES, or NO.
 
 Possible values:
+
 | Value | Description |
 | --- | ---|        
 | connlog | foobar |
