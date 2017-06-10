@@ -16,8 +16,8 @@ Possible values:
 
 |Value|Description|
 |:---|:---|        
-|connlog||
-|invstart||
+|connlog|Works only on staff|
+|invstart|Sets whether players enters game wizinvis|
 |title||
 |afk||
 |maxphysical||
