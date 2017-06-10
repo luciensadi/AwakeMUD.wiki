@@ -43,8 +43,8 @@ Possible values:
 |frozen|Sets FROZEN flag.|
 |karma|Sets Karma value. Value must include two decimals without the point.|
 |drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
-|hunger||
-|thirst||
+|hunger|Sets HUNGER level ('off', 0 to 24).|
+|thirst|Sets THIRST level ('off', 0 to 24).|
 |killer||
 |level||
 |room||
