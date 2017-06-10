@@ -26,7 +26,7 @@ Possible values:
 |bod|Sets Body attribute.|
 |cha|Sets Charisma attribute.|
 |color|FIXME -- What's it do?|
-|connlog|Toggles visibility of connlog. Works only on staff|
+|connlog|Toggles visibility of connlog. Works only on staff.|
 |deleted|Sets DELETED flag.|
 |drunk|Sets DRUNK flag. Either 'off' or value from 0 to 24.|
 |edcon|Sets the ability to edit rooms in connected zones.|
