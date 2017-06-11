@@ -25,6 +25,8 @@ Credit goes to the original authors.
 
 [[DC|DC]]
 
+[[DESTRING|DESTRING]]
+
 [[ECHO|ECHO]]
 
 [[FORCE|FORCE]]
