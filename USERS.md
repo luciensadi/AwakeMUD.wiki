@@ -11,11 +11,12 @@ The following switches are available:
 `-k` or `-o` Show only killers/outlaws  
 `-p` Show only sockets in state 'Playing'  
 `-d` Show only non-playing (deadweight) sockets  
-`-n <name>` Show the socket with <name> associated with it  
-`-h <host>` Show all sockets from <host>
-
-
+`-n <name>` Show the socket with `<name>` associated with it  
+`-h <host>` Show all sockets from `<host>`
 
 ## Example
+`users`  
+`users -p`
 
 ## See also
+[[DC|DC]]
