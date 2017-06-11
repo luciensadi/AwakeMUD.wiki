@@ -37,6 +37,10 @@ Credit goes to the original authors.
 
 [[GOTO|GOTO]]
 
+[[HLIST|HLIST]]
+
+[[ICLIST|ICLIST]]
+
 [[IEDIT|IEDIT]]
 
 [[ILIST|ILIST]]
