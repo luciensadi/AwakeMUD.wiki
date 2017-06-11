@@ -9,6 +9,8 @@ Credit goes to the original authors.
 
 ## Commands available to staff on AwakeMUD CE
 
+[[ADVANCE|ADVANCE]]
+
 [[AECHO|AECHO]]
 
 [[AT|AT]]
@@ -18,6 +20,8 @@ Credit goes to the original authors.
 [[BAN|BAN]]
 
 [[COPYOVER|COPYOVER]]
+
+[[CRASHMUD|CRASHMUD]]
 
 [[DC|DC]]
 
@@ -81,7 +85,7 @@ Credit goes to the original authors.
 
 [[SNOOP|SNOOP]]
 
-[[SPELLSET|SPELLSET]]  Not yet implemented.
+[[SPELLSET|SPELLSET]]
 
 [[STAT|STAT]]
 
@@ -102,6 +106,8 @@ Credit goes to the original authors.
 [[VNUM|VNUM]]
 
 [[VSTAT|VSTAT]]
+
+[[VTELEPORT|VTELEPORT]]
 
 [[WT|WT]]
 
