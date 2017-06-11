@@ -5,14 +5,14 @@
 The `stat` command is used to display information about players,
 monsters, and objects in the game. The type argument is optional.
 
-STAT PLAYER will search only for players; useful for players with
+`stat player` will search only for players; useful for players with
 potentially ambigous names like Snake.
 
-STAT OBJECT will search only for objects.
+`stat object` will search only for objects.
 
-STAT MOBILE will search only for NPCs.
+`stat mobile` will search only for NPCs.
 
-STAT FILE is used to stat players who are not logged in; the information
+`stat file` is used to stat players who are not logged in; the information
 displayed comes from the DB.
 
 ## Example
