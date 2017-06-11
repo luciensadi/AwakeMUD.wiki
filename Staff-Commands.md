@@ -81,7 +81,7 @@ Credit goes to the original authors.
 
 [[SNOOP|SNOOP]]
 
-[[SPELLSET|SPELLSET]]
+[[SPELLSET|SPELLSET]]  Not yet implemented.
 
 [[STAT|STAT]]
 
