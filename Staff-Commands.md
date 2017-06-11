@@ -57,6 +57,8 @@ Credit goes to the original authors.
 
 [[PARDON|PARDON]]
 
+[[PENALIZE|PENALIZE]]
+
 [[POOFIN|POOFIN]]
 
 [[POOFOUT|POOFOUT]]
@@ -108,6 +110,8 @@ Credit goes to the original authors.
 [[VSTAT|VSTAT]]
 
 [[VTELEPORT|VTELEPORT]]
+
+[[WIZLOCK|WIZLOCK]]
 
 [[WT|WT]]
 
