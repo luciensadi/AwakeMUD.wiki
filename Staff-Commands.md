@@ -45,6 +45,8 @@ Credit goes to the original authors.
 
 [[LOAD|LOAD]]
 
+[[LOGWATCH|LOGWATCH]]
+
 [[MEDIT|MEDIT]]
 
 [[MUTE|MUTE]]
