@@ -109,6 +109,8 @@ Credit goes to the original authors.
 
 [[STAT|STAT]]
 
+[[TAIL|TAIL]]
+
 [[TELEPORT|TELEPORT]]
 
 [[THAW|THAW]]
