@@ -97,6 +97,8 @@ Credit goes to the original authors.
 
 [[SHUTDOWN|SHUTDOWN]]
 
+[[SLIST|SLIST]]
+
 [[SLOWNS|SLOWNS]]
 
 [[SNOOP|SNOOP]]
