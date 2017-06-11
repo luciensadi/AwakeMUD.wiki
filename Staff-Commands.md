@@ -93,6 +93,8 @@ Credit goes to the original authors.
 
 [[SET|SET]]
 
+[[SETTIME|SETTIME]]
+
 [[SHOW|SHOW]]
 
 [[SHUTDOWN|SHUTDOWN]]
