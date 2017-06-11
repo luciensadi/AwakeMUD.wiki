@@ -113,7 +113,7 @@ Credit goes to the original authors.
 
 [[WIZLOCK|WIZLOCK]]
 
-[[WT|WT]]
+[[WTELL|WT]]
 
 [[ZAECHO|ZAECHO]]
 
