@@ -39,6 +39,8 @@ Credit goes to the original authors.
 
 [[IEDIT|IEDIT]]
 
+[[ILIST|ILIST]]
+
 [[INVIS|INVIS]]
 
 [[LAST|LAST]]
@@ -48,6 +50,8 @@ Credit goes to the original authors.
 [[LOGWATCH|LOGWATCH]]
 
 [[MEDIT|MEDIT]]
+
+[[MLIST|MLIST]]
 
 [[MUTE|MUTE]]
 
@@ -69,6 +73,8 @@ Credit goes to the original authors.
 
 [[PURGE|PURGE]]
 
+[[QLIST|QLIST]]
+
 [[REBOOT|REBOOT]]
 
 [[REDIT|REDIT]]
@@ -76,6 +82,8 @@ Credit goes to the original authors.
 [[RESTORE|RESTORE]]
 
 [[RETURN|RETURN]]
+
+[[RLIST|RLIST]]
 
 [[SEND|SEND]]
 
@@ -107,6 +115,8 @@ Credit goes to the original authors.
 
 [[USERS|USERS]]
 
+[[VLIST|VLIST]]
+
 [[VNUM|VNUM]]
 
 [[VSTAT|VSTAT]]
@@ -122,5 +132,7 @@ Credit goes to the original authors.
 [[ZAECHO|ZAECHO]]
 
 [[ZECHO|ZECHO]]
+
+[[ZLIST|ZLIST]]
 
 [[ZRESET|ZRESET]]
