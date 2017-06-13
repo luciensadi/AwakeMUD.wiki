@@ -2,7 +2,7 @@
 `hlist <begining number> <ending number>`
 
 ## Description
-The `hlist` command ist used to display a given range of matrix hosts along
+The `hlist` command is used to display a given range of matrix hosts along
 with their vnumber.
 
 ## Example
