@@ -8,7 +8,7 @@ with their vnumber.
 ## Example
 `ilist 35500 35504`
 
-Objects, 35500 to 35520:
+Objects, 35500 to 35504:
 1. [35500 - 0] A Dante's Inferno nightclub pass
 2. [35501 - 2] a black kevlar devil facemask
 3. [35502 - 1] troll sized partial heavy armor
