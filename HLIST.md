@@ -6,7 +6,8 @@ The `hlist` command ist used to display a given range of matrix hosts along
 with their vnumber.
 
 ## Example
-`hlist 1100 1199  
+`hlist 1100 1199`
+
 Hosts, 1100 to 1199:  
 1. [ 1100] Seattle LTG  
 2. [ 1101] Tacoma LTG  
@@ -16,7 +17,5 @@ Hosts, 1100 to 1199:
 6. [ 1105] Shadowland  
 7. [ 1106] Shadowland (OOC)  
 8. [ 1107] Council Island PLTG  
-`
-
 
 ## See also
