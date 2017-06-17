@@ -1,7 +1,7 @@
 # AWARD
 
 ## Usage
-`award <player> <pmount> <peason>`
+`award <player> <karma x100> <reason for award>`
 
 ## Description
 The `award` command is used to issue karma awards to players. `<amount>` must be specified
