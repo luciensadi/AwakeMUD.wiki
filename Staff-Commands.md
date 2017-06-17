@@ -25,6 +25,8 @@ Credit goes to the original authors.
 
 [[DC|DC]]
 
+[[DIG|DIG]]
+
 [[DESTRING|DESTRING]]
 
 [[ECHO|ECHO]]
