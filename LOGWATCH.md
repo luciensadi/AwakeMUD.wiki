@@ -8,12 +8,12 @@ all logs for a staffer. The other possible arguments work as toggles.
 
 ## Example
 `logwatch`  
-You are currently watching the following:
-  ConnLog
-  MiscLog
-  WizLog
+You are currently watching the following:  
+  ConnLog  
+  MiscLog  
+  WizLog  
 
-`logwatch` zonelog  
+`logwatch zonelog`  
 You will now see the ZoneLog.
 
 ## See also
