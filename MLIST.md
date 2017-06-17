@@ -1,4 +1,5 @@
 ## Usage
+`mlist <begining number> <ending number>`
 
 ## Description
 The `mlist` command is used to display a given range of mobiles along
