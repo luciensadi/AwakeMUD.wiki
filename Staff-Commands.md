@@ -9,8 +9,6 @@ Credit goes to the original authors.
 
 ## Commands available to staff on AwakeMUD CE
 
-[[ACCEPT|ACCEPT]]
-
 [[ADVANCE|ADVANCE]]
 
 [[AECHO|AECHO]]
@@ -26,8 +24,6 @@ Credit goes to the original authors.
 [[CRASHMUD|CRASHMUD]]
 
 [[DC|DC]]
-
-[[DECLINE|DECLINE]]
 
 [[DESTRING|DESTRING]]
 
@@ -76,8 +72,6 @@ Credit goes to the original authors.
 [[PARDON|PARDON]]
 
 [[PENALIZE|PENALIZE]]
-
-[[PGROUP|PGROUP]]
 
 [[POOFIN|POOFIN]]
 
