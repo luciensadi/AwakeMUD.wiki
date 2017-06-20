@@ -73,6 +73,8 @@ Credit goes to the original authors.
 
 [[PENALIZE|PENALIZE]]
 
+[[PGROUP|PGROUP]]
+
 [[POOFIN|POOFIN]]
 
 [[POOFOUT|POOFOUT]]
