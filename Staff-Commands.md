@@ -29,9 +29,9 @@ Credit goes to the original authors.
 
 [[DECLINE|DECLINE]]
 
-[[DIG|DIG]]
-
 [[DESTRING|DESTRING]]
+
+[[DIG|DIG]]
 
 [[ECHO|ECHO]]
 
