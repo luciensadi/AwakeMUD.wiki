@@ -2,3 +2,4 @@
   * [[Staff Documentation|Staff Documentation]]
     * [[Staff Commands|Staff Commands]]
     * [[Staff Guides|Staff Guides]]
+  * [[How to Write Elevators|Elevators]]
