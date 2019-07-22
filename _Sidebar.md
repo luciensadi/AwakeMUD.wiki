@@ -1,6 +1,6 @@
 * [[Home|Home]]
   * [[Staff Documentation|Staff Documentation]]
     * [[Staff Commands|Staff Commands]]
-    * [[The Definitive Builder's Guide|The Definitive Builder's Guide]]
+    * [[The Definitive Builder's Guide (WIP)|The Definitive Builder's Guide]]
     * [[Staff Guides|Staff Guides]]
   * [[How to Write Elevators|Elevators]]
