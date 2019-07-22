@@ -3,7 +3,7 @@ This WIP page will contain the most up-to-date information I have on building in
 Table of Contents:
 - [[Getting Started|Getting Started]] (character and zone setup)
 - [[Room Editing|Room Editing]]
---- [[Exit Information|Exit Information (redit)]]
---- [[Room Flags|Room Flags (redit)]]
---- [[Matrix Jackpoint Information|Matrix Jackpoints (redit)]]
---- [[Combat Options|Combat Options (redit)]]
+ - [[Exit Information|Exit Information (redit)]]
+ - [[Room Flags|Room Flags (redit)]]
+ - [[Matrix Jackpoint Information|Matrix Jackpoints (redit)]]
+ - [[Combat Options|Combat Options (redit)]]
