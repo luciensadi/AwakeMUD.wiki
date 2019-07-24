@@ -9,4 +9,4 @@ A *zone* is a collection of vnums.
 - They also specify concepts like jurisdiction, security level, and importantly, the ID numbers of the builders who are authorized to edit the zone.
 For more information on zones, including the commands used to list and edit them, see [[the zones page|Zones]].
 
-[[*Zone commands*|Zone Commands]] are the instructions you can write into a zone to specify what NPCs should be loaded where; whether doors should be closed/locked; where vehicles and items load; etc.
+*[[Zone commands|Zone Commands]]* are the instructions you can write into a zone to specify what NPCs should be loaded where; whether doors should be closed/locked; where vehicles and items load; etc.
