@@ -8,3 +8,6 @@ Table of Contents:
   - [[Room Flags|Room Flags (redit)]]
   - [[Matrix Jackpoint Information|Matrix Jackpoints (redit)]]
   - [[Combat Options|Combat Options (redit)]]
+
+Extras:
+- [[Block Text Entry: Tips and Tricks]]
