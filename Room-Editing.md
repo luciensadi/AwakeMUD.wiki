@@ -20,6 +20,8 @@ The Domain Type of a room is the Shamanic domain this room is located in. For mo
 ## 6-f) Exits
 Exits are displayed as the vnum they connect to if they exist. Selecting one of these will put you into the exit editing menu (more on this below).
 
+---
+
 ### 1) Exit To
 This is the vnum that this exit connects to.
 
@@ -54,8 +56,12 @@ This is the TN to notice the exit. Zero means the door is not hidden.
 ### a) Purge exit.
 Always use this to leave the menu if you do not want to keep the exit. Failing to do so will result in an exit leading to 'A Bright Light'.
 
+---
+
 ## g) Edit Jackpoint
 This controls the Matrix connectivity of a room. The default is no jackpoint; consequentially, this can be safely ignored unless the room has a reason to have a Matrix jackpoint in it. If you do need to edit it, these are the fields:
+
+---
 
 ### 0) To Host
 This is the vnum of the host that the jackpoint connects to.
@@ -84,6 +90,8 @@ The phone number that is displayed on caller ID if the decker uses this jackpoin
 ### 7) Physical Address
 A short string with the location of the jackpoint.
 
+---
+
 ## h) Light Level
 Allows you to set the light-level of the room. The list is not sorted in any particular manner.
 
@@ -92,6 +100,8 @@ Allows you to set the smoke level. Smoke shows up when you LOOK and can obscure 
 
 ## j) Combat Options
 Allows you to configure various combat behaviors.  Most of these have no real effect, except for Z-height, which should always be set.
+
+---
 
 ### 1) Crowd
 Crowd has very little effect; this field adds to the TNs of Puma shamans if it is greater than 4. This value also shows up in SURVEY.
@@ -104,6 +114,8 @@ This field has no effect.
 
 ### 4-6) X, Y, Z
 These three fields combine to form the dimensions of a room. Z is used for slouch penalties.
+
+---
 
 ## k) Background Count
   Background Count modifies TNs for spellcasting and magic use in the area. Background Count is covered in detail on Page 83 of 'Magic in the Shadows'.
