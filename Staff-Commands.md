@@ -17,6 +17,8 @@ Credit goes to the original authors.
 
 [[AWARD|AWARD]]
 
+[[AUTHORIZE]]
+
 [[BAN|BAN]]
 
 [[COPYOVER|COPYOVER]]
@@ -24,6 +26,8 @@ Credit goes to the original authors.
 [[CRASHMUD|CRASHMUD]]
 
 [[DC|DC]]
+
+[[DEBUG]]
 
 [[DESTRING|DESTRING]]
 
@@ -41,13 +45,33 @@ Credit goes to the original authors.
 
 [[GOTO|GOTO]]
 
+[[HANDBOOK]]
+
+[[HCONTROL]]
+
+[[HEDIT]]
+
+[[HELPEDIT]]
+
+[[HELPEXPORT]]
+
 [[HLIST|HLIST]]
 
 [[ICLIST|ICLIST]]
 
+[[ICLONE]]
+
+[[IDELETE]]
+
 [[IEDIT|IEDIT]]
 
 [[ILIST|ILIST]]
+
+[[ILOAD]]
+
+[[IMOTD]]
+
+[[INCOGNITO]]
 
 [[INVIS|INVIS]]
 
@@ -55,7 +79,13 @@ Credit goes to the original authors.
 
 [[LOAD|LOAD]]
 
+[[LOGWATCH]]
+
 [[LOGWATCH|LOGWATCH]]
+
+[[MCLONE]]
+
+[[MDELETE]]
 
 [[MEDIT|MEDIT]]
 
@@ -67,11 +97,21 @@ Credit goes to the original authors.
 
 [[NOTITLE|NOTITLE]]
 
+[[OLC]]
+
+[[OOCDISABLE]]
+
 [[PAGE|PAGE]]
+
+[[PAGES]]
 
 [[PARDON|PARDON]]
 
 [[PENALIZE|PENALIZE]]
+
+[[PERFMON]]
+
+[[PHONELIST]]
 
 [[POOFIN|POOFIN]]
 
@@ -82,6 +122,12 @@ Credit goes to the original authors.
 [[PURGE|PURGE]]
 
 [[QLIST|QLIST]]
+
+[[QEDIT]]
+
+[[RCLONE]]
+
+[[RDELETE]]
 
 [[REBOOT|REBOOT]]
 
@@ -97,11 +143,15 @@ Credit goes to the original authors.
 
 [[SET|SET]]
 
+[[SETTIME]]
+
 [[SETTIME|SETTIME]]
 
 [[SHOW|SHOW]]
 
 [[SHUTDOWN|SHUTDOWN]]
+
+[[SKILLSET]]
 
 [[SLIST|SLIST]]
 
@@ -113,6 +163,8 @@ Credit goes to the original authors.
 
 [[STAT|STAT]]
 
+[[SUBPOINT]]
+
 [[TAIL|TAIL]]
 
 [[TELEPORT|TELEPORT]]
@@ -121,9 +173,13 @@ Credit goes to the original authors.
 
 [[TRANS|TRANS]]
 
+[[TRIDLOG]]
+
 [[UNAFFECT|UNAFFECT]]
 
 [[UNBAN|UNBAN]]
+
+[[UNDIG]]
 
 [[UPTIME|UPTIME]]
 
@@ -133,20 +189,40 @@ Credit goes to the original authors.
 
 [[VNUM|VNUM]]
 
+[[VSET]]
+
 [[VSTAT|VSTAT]]
 
 [[VTELEPORT|VTELEPORT]]
+
+[[WHOTITLE]]
+
+[[WIZHELP]]
+
+[[WIZLOAD]]
 
 [[WIZLOCK|WIZLOCK]]
 
 [[WTELL|WTELL]]
 
+[[WTELLS|Communication History]]
+
+[[WTS|Communication History]]
+
 [[WWHO|WWHO]]
 
 [[ZAECHO|ZAECHO]]
 
+[[ZDELETE]]
+
 [[ZECHO|ZECHO]]
+
+[[ZEDIT]]
 
 [[ZLIST|ZLIST]]
 
+[[ZONE]]
+
 [[ZRESET|ZRESET]]
+
+[[ZSWITCH]]
