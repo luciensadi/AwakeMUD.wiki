@@ -20,3 +20,4 @@ Table of Contents:
 
 Extras:
 - [[Block Text Entry: Tips and Tricks]]
+- [[Affect Flags]]
