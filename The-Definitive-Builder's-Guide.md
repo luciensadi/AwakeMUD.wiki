@@ -8,7 +8,7 @@ Table of Contents:
 - [[Room Editing]]
   - [[Room Flags|Room Flags (redit)]]
 - [[Item Editing]]
-  - [[Item Flags]]
+  - [[Item Extra Flags]]
 - [[Mob Editing|NPC / Mobile Editing]]
   - [[Mob Flags]]
 - [[Quest Editing]]
