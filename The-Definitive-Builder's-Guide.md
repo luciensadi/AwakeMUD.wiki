@@ -1,6 +1,11 @@
 This WIP page will contain the most up-to-date information I have on building in AwakeMUD CE. If you see anything that's missing or needs updating, don't hesitate to let me know either on Discord or via an issue here!
 
-Table of Contents:
+## Table of Contents:
+### Style Guide
+- [[Thematic Elements of CE]]
+- [[Style Guide]]
+
+### Technical Guide
 - [[OLC Overview and FAQs]]
 - [[Setting Up A Builder And Zone|Getting Started]]
 - [[Zone Editing]]
@@ -18,6 +23,6 @@ Table of Contents:
 - [[Vehicle Editing]]
 - [[Helpfile Editing (Awake CE only)|Helpfile Editing]]
 
-Extras:
+### Extras:
 - [[Block Text Entry: Tips and Tricks]]
 - [[Affect Flags]]
