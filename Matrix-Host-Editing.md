@@ -26,7 +26,7 @@ This allows you to specify the type of host. Only LTG, RTG, and PLTG are impleme
 This sub-menu allows you to specify the host's subsystem ratings. Subsystem ratings are essentially the target number for specific classes of unauthorized actions in the host. These ratings are described in more detail in SR3 Core p205-206.
 
 ### 8) Subsystem Extras
-TBD
+Allows specification of scramble ratings and trapdoors for this host. If a scramble rating is set, the host slowly becomes harder over time. Trapdoors are 'secret passages' to other hosts, specified by vnum (0 for no trapdoor).
 
 ### 9) Trigger Steps
 TBD
