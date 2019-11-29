@@ -32,10 +32,10 @@ Allows specification of scramble ratings and trapdoors for this host. If a scram
 TBD
 
 ### 0) Exits
-TBD
+This menu allows you to add, delete, and view exits. To create an exit, you must know the vnum of the host you wish to allow exit to, and you must have an 8-digit phone number in mind that the exit can be assigned (ex: 9206-1105).
 
 ### A) Shutdown Start Text
-TBD
+This specifies the message printed when a shutdown is initiated on the host.
 
 ### B) Shutdown Stop Text
-TBD
+This specifies the message printed when a shutdown is aborted on the host.
