@@ -25,7 +25,7 @@ These are the flags that are currently able to be applied to rooms in Awake CE. 
    This legacy flag has no effect.
 
 ### !TRAFFIC
-   This flag blocks the display of traffic environmental messages. Only useful in conjuction with the road flag, as the MUD will only try to display traffic to outdoor roads. Great for driveways and access roads where you wouldn't expect to see city traffic.
+   This flag blocks the display of traffic environmental messages. Only useful in conjunction with the road flag, as the MUD will only try to display traffic to outdoor roads. Great for driveways and access roads where you wouldn't expect to see city traffic.
 
 ### !USED
    This legacy flag has no effect.
