@@ -95,6 +95,3 @@ These are the flags that are currently able to be applied to rooms in Awake CE. 
 
 ### TUNNEL
    This flag makes it so that only two characters / NPCs can be in the room at a time.
-
-### TUNNEL
-   This flag makes it so that only two characters / NPCs can be in the room at a time.
