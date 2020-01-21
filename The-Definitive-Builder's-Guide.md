@@ -21,7 +21,7 @@ This WIP page will contain the most up-to-date information I have on building in
 - [[Matrix IC Editing]]
 - [[Shop Editing]]
 - [[Vehicle Editing]]
-- [[Helpfile Editing (Awake CE only)|Helpfile Editing]]
+- [[Helpfile Editing]]
 
 ### Extras:
 - [[Block Text Entry: Tips and Tricks]]
