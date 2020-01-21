@@ -1,3 +1,9 @@
+_TODO:_
+_- What is OLC?_
+_- How do I use it?_
+_- How do I load things?_
+_- How do I test things?_
+
 A **vnum** is a positive integer that the game uses to refer to anything in-game. 
 - Rooms, objects, mobs, vehicles, and all other things in the game have vnums-- for instance, Grog's vnum is 35500, while Stacie's vnum is 35502. 
 - Confusingly, the indexes for objects, mobs, vehicles, rooms, etc are separate, so the same vnum can refer to multiple things (vnum 35500 is Grog, and the room Grog's standing in, and a Dante's Inferno nightclub pass...)
