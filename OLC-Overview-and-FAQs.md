@@ -1,10 +1,13 @@
-# FAQ
-
-## What is OLC?
+# Overview
 
 **OLC** is short for On-Line Creation. It is the name of the system that we use to modify the game world while logged in. AwakeMUD uses a modified OasisOLC system, which is documented in this wiki.
 
 If you're new to OLC, you'll want to follow the instructions laid out in the [[Getting Started]] guide. Once you've gotten your zone set up, you can work on creating your new material. Please see the [[index|The-Definitive-Builder's-Guide]] for information on the specific commands that can be used.
+
+If you're running your own copy of AwakeMUD and have actual players, we highly recommend that you run a second instance of the game as a builder's port, so changes and modifications take place out of players' sight. This allows you to only bring over areas that are completed, and also removes any possibility of the builders directly abusing their powers in-game.
+
+
+# FAQ
 
 ## How do I load the things I've created?
 
