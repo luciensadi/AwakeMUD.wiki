@@ -1,6 +1,3 @@
-_TODO:_
-_- How do I test things?_
-
 # FAQ
 
 ## What is OLC?
