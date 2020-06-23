@@ -24,9 +24,9 @@ Enter selection:
 ```
 
 1) This sets the internal name of the zone. This is not displayed to players.
-2) This sets the highest [[vnum|https://github.com/luciensadi/AwakeMUD/wiki/OLC-Overview-and-FAQs]] that the zone covers. The zone always starts at (zone number * 100), so Aztech Pyramid starts at vnum 7400 and goes to 7699, granting it 300 vnums of each type to work with. **Note that this means that zones 75 and 76 cannot be created, as they would overlap with Aztech's vnums.**
+2) This sets the highest [[vnum|OLC-Overview-and-FAQs#Glossary]] that the zone covers. The zone always starts at (zone number * 100), so Aztech Pyramid starts at vnum 7400 and goes to 7699, granting it 300 vnums of each type to work with. **Note that this means that zones 75 and 76 cannot be created, as they would overlap with Aztech's vnums.**
 3) This sets the lifespan of the zone in IRL minutes. As such, Aztech resets every 10 minutes.
-4) This sets the logic for zone resetting. You may select 'Don't reset' or 'Always reset' (self-explanatory), or you may select 'Reset only if no PCs are in the zone', which causes it to wait until it's empty to reset.
+4) This sets the logic for zone resetting. You may select 'Don't reset' or 'Always reset' (self-explanatory), or you may select 'Reset only if no PCs are in the zone', which causes it to wait until it's empty of player characters to reset.
 5) This sets the sensitivity of the guards; higher is more sensitive.
 6) This sets the jurisdiction, which is used to specify where corpses and vehicles go on expiration (ther are per-jurisdiction Docwagon rooms and parking garages).
 7) This specifies the ID numbers of the low-privileged builders who are allowed to edit this zone. See #186 for a known issue with this mode.
