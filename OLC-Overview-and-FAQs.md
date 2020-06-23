@@ -38,6 +38,6 @@ A **zone** is a collection of vnums.
 - By default, a zone contains 100 vnums, starting with its own number multiplied by 100. For example, zone 6 (Taxicabs and Standard Gear) contains vnums 600-699.
 - Zones have their own reset logic, in which you can specify *zone commands* that cause certain things to happen in the zone on a specified schedule.
 - They also specify concepts like jurisdiction, security level, and importantly, the ID numbers of the builders who are authorized to edit the zone.
-For more information on zones, including the commands used to list and edit them, see [[the zones page|Zones]].
+For more information on zones, including the commands used to list and edit them, see [[the zone editing page|Zone-Editing]].
 
-**[[Zone commands|Zone Commands]]** are the instructions you can write into a zone to specify what NPCs should be loaded where; whether doors should be closed/locked; where vehicles and items load; etc.
+**[[Zone commands|All-About-Zone-Commands]]** are the instructions you can write into a zone to specify what NPCs should be loaded where; whether doors should be closed/locked; where vehicles and items load; etc.
