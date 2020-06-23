@@ -1,8 +1,29 @@
 _TODO:_
-_- What is OLC?_
-_- How do I use it?_
-_- How do I load things?_
 _- How do I test things?_
+
+# FAQ
+
+## What is OLC?
+
+**OLC** is short for On-Line Creation. It is the name of the system that we use to modify the game world while logged in. AwakeMUD uses a modified OasisOLC system, which is documented in this wiki.
+
+If you're new to OLC, you'll want to follow the instructions laid out in the [[Getting Started]] guide. Once you've gotten your zone set up, you can work on creating your new material. Please see the [[index|The-Definitive-Builder's-Guide]] for information on the specific commands that can be used.
+
+## How do I load the things I've created?
+
+Rooms will already exist in the game-- once you finish editing, the room is there and accessible, and may be traveled to with `goto <vnum>`.
+
+Objects may be loaded on a temporary basis with `iload <vnum>` or `wizload object <vnum>` (these commands do the same thing). In order to make the object load on a permanent basis, you will need to [[write zone commands|All-About-Zone-Commands]] to load them into the game.
+
+Mobs may be loaded on a temporary basis with `wizload mob <vnum>`. If you want them to load permanently, you'll want to use a [[zone command|All-About-Zone-Commands]] to do so.
+
+Vehicles may be loaded without an owner by using `wizload veh <vnum>`. If you want to set its owner, use `vset <vehicle> owner <your ID number>` (your ID number can be seen with `stat self`). Alternatively, you can wizload the vehicle in a vehicle shop's storeroom such as room 10022 or 1398, then purchase the vehicle at the corresponding shop (10021 or 1399, respectively). If you want your vehicle to be permanently for sale in that shop, you can use a zone command to have it spawn in the shop's storeroom.
+
+## How do I test things?
+
+You'll want to use a mortal (non-staff) character for testing out your new areas. Staff characters have extra perks and settings that interfere with proper testing. It's recommended to have your staff character online as well so you can simplify movement of your test character-- for example, `transfer <target>` will summon the target to you, or `teleport <target> <destination vnum>` will send them to the specified destination.
+
+# Glossary
 
 A **vnum** is a positive integer that the game uses to refer to anything in-game. 
 - Rooms, objects, mobs, vehicles, and all other things in the game have vnums-- for instance, Grog's vnum is 35500, while Stacie's vnum is 35502. 
