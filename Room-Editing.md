@@ -1,5 +1,7 @@
 The `redit` command is used to create and modify rooms in the OLC system. There are two forms of syntax for this command; `redit` on its own edits the room you are currently standing in, and `redit <room_number>` edits the room with the given identification number. If the given number has no associated room, a room will be created with that number as its identifier.
 
+To make exits between rooms, it's easiest to use the `dig` command-- just `dig <direction> <vnum>` to create an exit to the targeted room. The targeted room will also have a linked exit pointing back at the room you dug from.
+
 ## The main `redit` menu:
 
 ### 1) Room Name
