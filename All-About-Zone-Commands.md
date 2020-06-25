@@ -20,4 +20,28 @@ The (always) field means that this command is executed every time the zone reset
 The rest of the string describes what the command does, and the parameters being passed to it. We'll go into more detail about the various command types and their parameters in the next section.
 
 # The Zone Command Editing Workflow
--- todo
+
+Once you've `zswitch`ed to your zone, you can create a new zone command with `zedit add`. This will put you in an interface that allows you to specify your command type.
+
+## Zone Command Types
+```
+1) MOB (load an NPC at a location in the world)
+2) OBJECT (load an object at a location in the world)
+3) PUT (put an object inside the previous object you loaded)
+4) EQUIP (equip an object to the previous NPC you loaded)
+5) GIVE (add an object to the inventory of the previous NPC you loaded)
+6) REMOVE (remove an object from a room)
+7) DOOR (set the state of a door in your zone)
+8) GIVE NUMBER (same as #5, but with a quantity)
+9) CYBER/BIOWARE (install an object as cyberware to the previous NPC you loaded)
+0) VEHICLE (load a vehicle at a location in the world)
+A) DRIVER/PASSENGER (load an NPC into the previous vehicle you loaded)
+B) UPGRADE (install an upgrade into the previous vehicle you loaded)
+C) CARRIED (put an object into the cargo of the previous vehicle you loaded)
+D) HOST (load an object into a Matrix host)
+n) NOTHING (does nothing; any command set to this will be deleted at next boot)
+```
+
+## Zone Conditionals
+
+ALWAYS always happens on reset. IF LAST only happens if the previous zone command succeeded.
