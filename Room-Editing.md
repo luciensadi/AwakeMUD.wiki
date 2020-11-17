@@ -34,7 +34,7 @@ This is the description of the exit, seen when you LOOK in the exit's direction.
 These are the aliases of the exit. The first name is important- it shows up in the interaction messages. Example: I open an exit with the namelist 'doors door double'.  The message printed is "You open the doors."
 
 #### 4) Key vnum
-This is the vnum of the item that serves as the key. If no key vnum is entered, the default key (item number 0) will be used as the key for this door.
+This is the vnum of the item that serves as the key. If no key vnum is entered, the default key (item number 0) will be used as the key for this door. Note that if no key is specified, the door cannot be bypassed– it will claim it does not have an electronic lock.
 
 #### 5) Door flag
 This lets you select the type of door on this exit. The types are as follows:
@@ -42,6 +42,8 @@ This lets you select the type of door on this exit. The types are as follows:
 - No Door: Exit cannot be opened/closed.
 - Closeable Door: Exit can be closed/locked/bypassed.
 - Pickproof: Exit can be closed and locked but not bypassed.
+- Astrally-warded closeable door: Closeable door that projections cannot pass through.
+- Astrally-warded pickproof door: Pickproof door that projections cannot pass through.
 
 #### 6) Lock Level
 This is the target number required to bypass the door.
