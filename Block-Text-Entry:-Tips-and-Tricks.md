@@ -5,4 +5,4 @@ Block text entry has two settings: formatting and non-formatting.
 - In non-formatting mode, the text will appear exactly as you enter it.
   - To enter non-formatting mode, type `/**/` at the beginning of the very first line you enter. This will skip formatting for the text you enter.
 
-To add an empty line between paragraphs, hit <enter> on a new, blank line. Alternatively, if you're copy-pasting multiple blocks at once and want to have them separated, put the neutral color code `^n` on each blank line to ensure it's counted.
+To add an empty line between paragraphs, hit enter on a new, blank line. Alternatively, if you're copy-pasting multiple blocks at once and want to have them separated, put the neutral color code `^n` on each blank line to ensure it's counted.
