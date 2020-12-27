@@ -10,24 +10,29 @@ Elevator Line:
 
 Floor Line: Each two-number line below the elevator code designates a floor. Make sure the number of lines matches the number of floors in the elevator heading. 
 - First number is the room vnum of the room you'd like your elevator attached to. 
-- Second number is the numerical direction code that the door opens in (starts at 0 and goes clockwise).
+- Second number is the vnum of the shaft that corresponds with this floor.
+- Third number is the numerical direction code that the door opens in (starts at 0 and goes clockwise).
 
 Example elevator file:
 ```
-3
+4
 60531 1 2 4
-60530 4
-60532 4
+60530 60621 4
+60532 60622 4
 17122 2 7 0
-17127 0
-17137 4
-17135 4
-17133 4
-17131 4
-17128 4
-17121 4
+17127 17181 0   
+17137 17182 4   
+17135 17183 4
+17133 17184 4
+17131 17185 4
+17128 17186 4
+17121 17187 4
 70317 1 1 0
-70302 4
+70302 70331 4
+10031 1 3 -1
+10029 10034 0
+10028 10033 0
+10030 10032 0
 ```
 
 In the above file, we can see that we have three elevators. The first elevator's car is rnum 60531, which has 1 row of buttons on its panel and goes to a total of 2 floors. It starts on floor 4, so the floors available are 4 and 5. (You may recognize this as the chargen elevator).
