@@ -2,16 +2,18 @@ Elevators are processed at startup from the flat file located at `lib/etc/elevat
 
 First number: The total number of elevator blocks in the file.
 
-Elevator Line: 
+###Elevator Line:
+Each elevator has a single Elevator Line at the top of its entry that describes the car and the elevator's settings.
 - First number is the elevator car room vnum. 
 - Second number is (probably) the number of columns on the elevator button panel. 
 - Third number is the number of floors. 
 - Fourth number is the lowest elevator floor available; -# for basement. All floors are counted up incrementally from here.)
 
-Floor Line: Each two-number line below the elevator code designates a floor. Make sure the number of lines matches the number of floors in the elevator heading. 
+###Floor Line: 
+Each two-number line below the elevator code designates a floor. Make sure the number of lines matches the number of floors in the elevator heading.
 - First number is the room vnum of the room you'd like your elevator attached to. 
 - Second number is the vnum of the shaft that corresponds with this floor.
-- Third number is the numerical direction code that the door opens in (starts at 0 and goes clockwise).
+- Third number is the numerical direction code that the door opens in (starts at 0 and goes clockwise). See bottom of this page for the list of directions.
 
 Example elevator file:
 ```
@@ -37,3 +39,16 @@ Example elevator file:
 
 In the above file, we can see that we have three elevators. The first elevator's car is rnum 60531, which has 1 row of buttons on its panel and goes to a total of 2 floors. It starts on floor 4, so the floors available are 4 and 5. (You may recognize this as the chargen elevator).
 Its two floors let out to to the south (direction 4) to rnums 60530 and 60532 respectively.
+
+
+###List of directions:
+```
+#define NORTH          0
+#define NORTHEAST      1
+#define EAST           2
+#define SOUTHEAST      3
+#define SOUTH          4
+#define SOUTHWEST      5
+#define WEST           6
+#define NORTHWEST      7
+```
