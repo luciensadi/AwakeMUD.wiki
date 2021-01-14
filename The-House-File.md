@@ -14,3 +14,15 @@ The house file at `lib/etc/houses` controls the apartments in the game. It is fo
 
 ### The Room Line
 `<room vnum> <key vnum> <direction of exit to atrium> <lifestyle> <apt name> <PC owner's idnum (set to 0)> 0 <paid until (set to 0)>`
+
+### Directions
+```
+#define NORTH          0
+#define NORTHEAST      1
+#define EAST           2
+#define SOUTHEAST      3
+#define SOUTH          4
+#define SOUTHWEST      5
+#define WEST           6
+#define NORTHWEST      7
+```
