@@ -25,7 +25,7 @@ Exits are displayed as the vnum they connect to if they exist. Selecting one of 
 ---
 
 #### 1) Exit To
-This is the vnum that this exit connects to.
+This is the vnum that this exit connects to. If you select a vnum that doesn't exist, the exit will either not exist when you look, or will lead to A Bright Light (0).
 
 #### 2) Description
 This is the description of the exit, seen when you LOOK in the exit's direction.
@@ -57,7 +57,12 @@ This allows you to select the barrier rating of the door. This is used in breaka
 #### 9) Hidden Rating
 This is the TN to notice the exit. Zero means the door is not hidden.
 
-#### a) Purge exit.
+#### a) Leaving-through-this-exit second-person custom message: (null)
+#### b) Leaving-through-this-exit third-person custom message: (null)
+#### c) Entering-from-this-exit third-person custom message: (null)
+These allow you to specify custom strings to display when someone moves through the exit. For example, if the exit is a small hole in the eastern wall, you can put `"You contort yourself and squeeze through the hole in the wall."`, `"$n contorts $mself and squeezes through the hole in the eastern wall."`, and `"$n squeezes $mself out of the hole in the western wall."` respectively.
+
+#### x) Purge exit.
 Always use this to leave the menu if you do not want to keep the exit. Failing to do so will result in an exit leading to 'A Bright Light'.
 
 ---
