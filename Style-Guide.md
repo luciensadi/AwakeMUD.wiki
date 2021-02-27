@@ -1,6 +1,10 @@
 ### Description Length
 Aim for 4-6 lines in length; this is enough to include detail, while not overwhelming the people who do want to explore a zone. For rooms, remember that you can also add thematic items and props to a room if you want more detail outside of the room's desc-- instead of writing in a counter that circles the room, you can add the counter, and even put drawers in it to load flavor items into if you want.
 
+Less is more. The major goal of writing is not to specifically describe the scene to the last detail like an engineer. You are entertaining the reader, and trying to INVOKE the room into their mind. Metaphors, using fewer words, and invoking concepts will bring it to life more effectively then precisely describing the room as an engineer. Don't go overboard and don't go repetitive.
+
+If you have a dozen identical hallways and rooms, merge them all into as few rooms as possible. Or make it a single room that loops back on itself to give an impression of length, with other areas branching off (looping rooms don't always have to be mazes).
+
 ### Extra Descriptions
 It's rare for players to read extra descriptions-- most players don't know they exist. You can write them if you want to, but this is a low-return way to add information. Exceptions are book-style items that clearly instruct the player on how to read the pages.
 
