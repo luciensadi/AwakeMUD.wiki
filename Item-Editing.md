@@ -55,4 +55,4 @@ Syntax: `iedit <vnum>`
   This field is used to apply bonuses and penalties to the character when equipping the item. These options should not be used without checking with your head immortal first.
 
 ### i) Item extra descriptions
-  You can set extra descriptions here, specifying their keywords and the desc they print.
+  You can set extra descriptions here, specifying their keywords and the desc they print. Try highlighting the keyword in color, see the Style Guide for details.
