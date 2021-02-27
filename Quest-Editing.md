@@ -73,4 +73,5 @@ The message the Johnson says to the player when they've already done the current
 ## h) Reward: -1 (null)
 
 An item reward for the quest.
+If you're going to have item rewards, try to have items to turn in that weigh more or the same amount as the reward - this essentially ensures that a player will have room for an item.
 ```
