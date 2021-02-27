@@ -1,10 +1,20 @@
-Shadowrun is a crazy, kind of wacky, mashup of traditional cyberpunk and high fantasy magic. It's real draw over other cyberpunk is the combination of a bit of hyper-violence slapstick with the normally gray, gritty, realistic tales of back-and-forth in the shadows.
+# Shadowrun
 
-You wanna be a mage dressed as a stripper while wearing high heels and shooting uzis? Sure, go ahead. You want to make a grim fellow who was a spy, running the shadows and keeping himself as bland as possible while looking over his shoulder? Right.
+A crazy, kind of wacky, mashup of traditional cyberpunk and high fantasy magic. It's real draw over other cyberpunk is the combination of a bit of hyper-violence slapstick with the normally gray, gritty, realistic tales of back-and-forth in the shadows.
 
-Don't go crazy with color, but don't make anything Corporate Espionage: The scheming. It mostly leans on the former for inspiration with the latter's style washing over it to keep things muted: That makes bursts of insanity or craziness stand out even more.
+You wanna have a mage dressed as a stripper while wearing high heels and shooting dual uzis? Sure, go ahead. You want to make a grim fellow who was a spy, running the shadows and keeping himself as bland as possible while looking over his shoulder? Right.
 
-When you start building a zone, start with the NARRATIVE and THEME first. Building outwards from there will give you a lot easier time.
+Don't go crazy with color, but don't make anything Corporate Espionage: The scheming. It mostly leans on the former for inspiration with the latter's style washing over it to keep things muted. That makes the bursts of insanity or craziness stand out even more, and an entertaining relief as opposed to expected.
+
+## Theme / Zone Inspiration
+
+When you start building a zone, start with the THEME first. Building outwards from there will give you a lot easier time - and make it easier to pair up gear, items, and mobs that all seem to 'fit' and belong there.
+
+Do you want pirates and sunshine? Do you want a cold, military-industrial complex? Do you a leisurely setting of people going about their normal lives that hides a festering secret of Stepford Wives?
+
+Pick a THEME and stick to it - draw narrative inspiration from it.
+
+### Narratives and Word Choice
 
 It's important to keep in mind that it's easier to refer to rooms as you would NPCs - they each have a certain theme and a narrative, and their presence warps the content and way the narrative is presented.
 
