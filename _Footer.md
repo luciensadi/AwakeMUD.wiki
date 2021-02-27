@@ -1,1 +1,0 @@
-Tips: If you're going to have an item reward, try to have items to turn in that weigh more or the same amount as the reward - this essentially ensures that a player will have room for an item.
