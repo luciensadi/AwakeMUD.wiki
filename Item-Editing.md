@@ -2,6 +2,8 @@
 
 Syntax: `iedit <vnum>`
 
+Note: Try to search the github for an appropriate item first, especially if it's something like cyberware that would already be coded into the game. This reduces item bloat.
+
 ## Main iedit menu
 ### 1) Item keywords
   These are the aliases / keywords that one can use when referring to the item in commands. Make them as verbose as possible; 'an Ares Predator III' with the room description 'A powerful black handgun with the Ares logo embossed in the slide' would have the keywords 'powerful black handgun ares predator iii 3' at the minimum.
