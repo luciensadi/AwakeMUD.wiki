@@ -36,6 +36,7 @@ You can only have one socialization-flagged room in a PGHQ, and it must be publi
 You must provide the room name and room description for each room you request. You may optionally also provide a night description that is automatically swapped out during the game day. For example, this is the entrance to the Junkyard:
 
 ---
+
 Room name: 
 Just Inside the Gates
 
@@ -49,6 +50,7 @@ The darkness is pervasive here, the few lights that filter in from the
 street casting deep pools of shadow throughout the Junkyard. The vague bulk of
 a car that's slid from its pile hangs overhead, an ominous dark patch in the
 night sky above. 
+
 ---
 
 3) Adding Life
@@ -58,6 +60,7 @@ You may purchase mobs (NPCs) for your HQ for 15 syspoints each. These mobs can b
 You must provide the name, room description, and look description of all mobs. For example, this is a clubber from Dante's:
 
 ---
+
 Name: 
 A hip clubber wannabe
 
@@ -67,6 +70,7 @@ A clubber wannabe, trying to be hip, stands in line here.
 Look description:
 He is wearing the latest trendy threads, and has the latest trendy haircut,
 and is trying way too hard to look cool.
+
 ---
 
 Each mob may be upgraded in one of the following mutually-exclusive "packaged" ways for a cost of 5 syspoints:
@@ -94,6 +98,7 @@ You can add message boards to your space for 5 syspoints each, with a limit of o
 As with rooms and mobs, you must provide the descriptions for the object. Here is an Ares Predator II's:
 
 ---
+
 Item name: 
 an Ares Predator II
 
@@ -102,6 +107,7 @@ An Ares Predator II has been dropped here.
 
 Look description: 
 A more reliable version of the original Predator. 
+
 ---
 
 5) Submitting Blueprints
