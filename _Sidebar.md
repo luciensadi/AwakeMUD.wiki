@@ -6,3 +6,4 @@
     * [[Staff Guides|Staff Guides]]
   * [[How to Write Elevators|Elevators]]
   * [[How to Write Apartments|The House File]]
+  * [[PGHQ Guidelines]]
