@@ -13,4 +13,5 @@ In order of importance
    * Complete clearly unfinished zones or bring them up to standard practice.
  * Add more content
  * Add more money sinks to the game (usually but not always by giving players cool stuff to buy)
+
 List is probably incomplete.
