@@ -8,3 +8,4 @@
   * [[How to Write Elevators|Elevators]]
   * [[How to Write Apartments|The House File]]
   * [[PGHQ Guidelines]]
+  * [[Syspoint Bounties]]
