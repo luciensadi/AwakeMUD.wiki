@@ -122,11 +122,7 @@ Please use a pastebin/google docs/image hosting site for the files. We do not ac
 
 You may edit descriptions, move flags around, etc at a cost of 2 sysp per edit. Note that each edit request requires a builder to go in and change things by hand, so please bundle your edits together and submit them as one batch request rather than many small requests over time.
 
-7) Maintenance costs
-
-5 syspoints (aka one character's involvement in one excellent scene) will be withdrawn from the group's bank per month to cover maintenance. If there isn't enough, staff will be notified, and the PGHQ will be closed off until paid. HQs that go unpaid for significant lengths of time (at least three months) will be converted into adventure zones; reclaiming these will be difficult and will require RP staff involvement.
-
-8) Final Notes
+7) Final Notes
 
 Anything not listed above is not purchasable.
 
