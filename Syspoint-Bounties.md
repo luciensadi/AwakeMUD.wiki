@@ -8,4 +8,4 @@ non-RP items, from least to most reward:
 - build content on the buildport (anywhere from just adding quests here and there to making whole zones)
 - submit working code that adds desired features
 
-See to-do list for some further details. Specifics might be added later, including bounties.
+See [[to-do list]] for some further details. Specifics might be added later, including bounties.
