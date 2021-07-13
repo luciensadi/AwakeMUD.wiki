@@ -128,4 +128,6 @@ You may edit descriptions, move flags around, etc at a cost of 2 sysp per edit. 
 
 8) Final Notes
 
-Anything not listed above is not on the table. This specifically includes jacksites, power sites, Hellhound bus linkups, special code, etc. If you think something should be included that isn't, you can post in the #suggestions Discord channel to request it.
+Anything not listed above is not purchasable.
+This specifically means jacksites, power sites, Hellhound bus linkups, special code, etc.
+If you think something should be included that isn't, you can post in the #suggestions Discord channel to request it.
