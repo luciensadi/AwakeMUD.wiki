@@ -19,4 +19,5 @@ In order of importance
  * Add more money sinks to the game (usually but not always by giving players cool stuff to buy)
 
 List is probably incomplete.
-Part of the issue is the limited amount of trust and the even more limited amount of available oversight/attention. Can't just give everyone read/write access willy-nilly.
+
+https://i.imgur.com/Ic1BmjK.png
