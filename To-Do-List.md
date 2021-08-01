@@ -6,7 +6,7 @@ In order of importance
      * When a player succeeds or fails particularly well, they should /know/.
      * Helpfiles should provide information pertinent to players new to Shadowrun who intend to play the MUD. 
    * Make enemies/jobs scale appropriately with difficulty/reward.
-     * Mostly finished. Needs to have the chart inserted somewhere for visibility for new builders.
+     * Mostly finished.
    * Alter mechanics to more suit the MUD, regardless of canon or not.
      * Scale weapon cost and rarity based on power, and not the arbitrary costs in the rulebooks.
      * Give rare weapons/objectively worse weapons their own unique usable advantages (as opposed to just buffing / nerfing everything to be the same - see swords versus polearms, SMGs versus ARs, lasers versus literally anything, etc. Good reference examples: clubs, machine guns)
