@@ -1,12 +1,12 @@
 This WIP page will contain the most up-to-date information I have on building in AwakeMUD CE. If you see anything that's missing or needs updating, don't hesitate to let me know either on Discord or via an issue here!
 
 ## Table of Contents:
+- [[START: READ ME]]
 ### Style Guide
 - [[Thematic Elements of CE]]
 - [[Style Guide]]
 
 ### Technical Guide
-- [[START: READ ME]]
 - [[OLC Overview and FAQs]]
 - [[Setting Up A Builder And Zone|Getting Started]]
 - [[Zone Editing (zedit)|Zone Editing]]
