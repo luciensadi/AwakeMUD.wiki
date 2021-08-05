@@ -13,3 +13,5 @@ Try to squeeze in at least a related job linking into that area from somewhere e
 Limit yourself to roughly three jobs per johnson, so people can actually do every job without being frustrated by the time rotation.
 
 Congratulations. You now have a basic zone ready to go and be released. You can go back and finish it later. Maybe listen to players' suggestions on what to add.
+
+# TL;DR LIMIT YOURSELF SO YOU DON'T DIE
