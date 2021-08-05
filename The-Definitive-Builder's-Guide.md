@@ -6,6 +6,7 @@ This WIP page will contain the most up-to-date information I have on building in
 - [[Style Guide]]
 
 ### Technical Guide
+- [[START: READ ME]]
 - [[OLC Overview and FAQs]]
 - [[Setting Up A Builder And Zone|Getting Started]]
 - [[Zone Editing (zedit)|Zone Editing]]
