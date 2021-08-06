@@ -2,9 +2,11 @@
 
 A crazy, kind of wacky, mashup of traditional cyberpunk and high fantasy magic. It's real draw over other cyberpunk is the combination of a bit of hyper-violence slapstick with the normally gray, gritty, realistic tales of back-and-forth in the shadows.
 
-You wanna have a mage dressed as a stripper while wearing high heels and shooting dual uzis? Sure, go ahead. You want to make a grim fellow who was a spy, running the shadows and keeping himself as bland as possible while looking over his shoulder? Right.
+You wanna have a flying mage dressed as a stripper while wearing high heels and shooting dual uzis? Sure, go ahead. You want to make a grim fellow who was a spy, running the shadows and keeping himself as bland as possible while looking over his shoulder? Right, except it turns out he's a clone, and every weekend he goes bowling with an awakened shape-shifting rabbit on the lam from a science facility.
 
 Don't go crazy with color, but don't make anything Corporate Espionage: The scheming. It mostly leans on the former for inspiration with the latter's style washing over it to keep things muted. That makes the bursts of insanity or craziness stand out even more, and an entertaining relief as opposed to expected.
+
+A dragon became president and then got exploded because of racism. This is the sort of nonsense you're doing. Go wild.
 
 ## Theme / Zone Inspiration
 
