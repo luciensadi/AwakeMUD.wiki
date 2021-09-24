@@ -37,8 +37,8 @@ Example elevator file:
 10030 10032 0
 ```
 
-In the above file, we can see that we have three elevators. The first elevator's car is rnum 60531, which has 1 row of buttons on its panel and goes to a total of 2 floors. It starts on floor 4, so the floors available are 4 and 5. (You may recognize this as the chargen elevator).
-Its two floors let out to to the south (direction 4) to rnums 60530 and 60532 respectively.
+In the above file, we can see that we have three elevators. The first elevator's car is vnum 60531, which has 1 row of buttons on its panel and goes to a total of 2 floors. It starts on floor 4, so the floors available are 4 and 5. (You may recognize this as the chargen elevator).
+Its two floors let out to to the south (direction 4) to vnums 60530 and 60532 respectively.
 
 
 ### List of directions:
