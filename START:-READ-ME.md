@@ -15,3 +15,5 @@ Limit yourself to roughly three jobs per johnson, so people can actually do ever
 Congratulations. You now have a basic zone ready to go and be released. You can go back and finish it later. Maybe listen to players' suggestions on what to add.
 
 # TL;DR LIMIT YOURSELF SO YOU DON'T DIE
+
+Oh yeah, and set the name for everything to be different, so you don't end up with an identical stack of rooms and NPCs that you have no idea which is doing what.
