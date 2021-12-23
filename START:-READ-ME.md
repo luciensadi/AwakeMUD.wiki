@@ -17,3 +17,5 @@ Congratulations. You now have a basic zone ready to go and be released. You can 
 # TL;DR LIMIT YOURSELF SO YOU DON'T DIE
 
 Oh yeah, and set the name for everything to be different, so you don't end up with an identical stack of rooms and NPCs that you have no idea which is doing what.
+
+And clone is your friend.
