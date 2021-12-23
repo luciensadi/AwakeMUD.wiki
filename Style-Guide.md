@@ -16,3 +16,6 @@ If you want to call out a command or extra description, put `##^W` in front of i
 
 ### Swearing
 Use Shadowrun swear words instead of IRL swear words. Ex: Frag, drek, hoop, slitch, etc. They can be found mixed into the [SR wiki's slang list](https://shadowrun.fandom.com/wiki/Slang).
+
+### Capital letters, a, an, or
+Use lowercase a or an, and never put a period or extra spaces. This is because the item's name is referenced in other strings in the middle of a sentence, so it looks weird if Person gets A Stupid Turkey. and eats it versus Person gets a stupid turkey and eats it.
