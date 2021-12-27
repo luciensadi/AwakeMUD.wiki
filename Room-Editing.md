@@ -20,7 +20,7 @@ Room Flags are flags that can be toggled to control the room's behavior in code.
 The Domain Type of a room is the Shamanic domain this room is located in. For more details, see [Domains].
 
 ### 6-f) Exits
-Exits are displayed as the vnum they connect to if they exist. Selecting one of these will put you into the exit editing menu (more on this below).
+Exits are displayed as the vnum they connect to if they exist. Selecting one of these will put you into the exit editing menu (more on this below). If you want a door to be *closed*, you must set it with [zone commands](https://github.com/luciensadi/AwakeMUD/wiki/All-About-Zone-Commands).
 
 ---
 
