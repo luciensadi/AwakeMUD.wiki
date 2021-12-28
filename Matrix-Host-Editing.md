@@ -1,4 +1,4 @@
-The `hedit` command is used to create and modify Matrix hosts in the OLC system. The syntax for this command is `hedit <host_number>`, which edits the host with the given [https://github.com/luciensadi/AwakeMUD/wiki/OLC-Overview-and-FAQs](vnum). For building the host, this [http://shadowrun.plasticwarriors.org/matrixhostgenerator.html](generator) is a useful reference.
+The `hedit` command is used to create and modify Matrix hosts in the OLC system. The syntax for this command is `hedit <host_number>`, which edits the host with the given [vnum](https://github.com/luciensadi/AwakeMUD/wiki/OLC-Overview-and-FAQs). For building the host, this [generator](http://shadowrun.plasticwarriors.org/matrixhostgenerator.html) is a useful reference.
 
 ## The main `hedit` menu:
 
