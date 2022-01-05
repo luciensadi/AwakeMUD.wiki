@@ -44,4 +44,4 @@ n) NOTHING (does nothing; any command set to this will be deleted at next boot)
 
 ## Zone Conditionals
 
-ALWAYS always happens on reset. IF LAST only happens if the previous zone command succeeded.
+ALWAYS always happens on reset. IF LAST only happens if the previous zone command succeeded. ONLY set spawn amount to -1 flag when used with IF LAST, because it does not respect count, which can lead to flood.
