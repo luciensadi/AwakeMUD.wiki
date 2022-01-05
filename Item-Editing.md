@@ -27,7 +27,7 @@ Note: Try to search the github for an appropriate item first, especially if it's
   These allow you to add affections to the item that will be applied to characters who wear/wield the item. A full listing of affection flags can be found at [[Affect Flags]].
 
 ### 8) Item wear flags
-  This menu allows you to set the locations that this item is wearable on.
+  This menu allows you to set the locations that this item is wearable on. If you remove the take flag, people will not be able to pick the item up.
 
 ### 9) Item weight
   This is the item's weight in kilograms, specifiable up to two decimal places.
