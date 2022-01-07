@@ -10,7 +10,6 @@ Then consolidate. You want the map to be FUN. Going through twenty identical roo
 
 Grant the area enough NPCs and population to give the 'busy level' you want. Cubicles? Tons of wageslaves. Desert? Barely anything. Perhaps a singular weird paracritter or two.
 Try to squeeze in at least a related job linking into that area from somewhere else.
-Limit yourself to roughly three jobs per johnson, so people can actually do every job without being frustrated by the time rotation.
 
 Congratulations. You now have a basic zone ready to go and be released. You can go back and finish it later. Maybe listen to players' suggestions on what to add.
 
