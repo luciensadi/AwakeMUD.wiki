@@ -95,3 +95,6 @@ These are the flags that are currently able to be applied to rooms in Awake CE. 
 
 ### TUNNEL
    This flag makes it so that only two characters / NPCs can be in the room at a time.
+
+### SOCIALIZE!
+   This makes a room a social room, displaying characters on the WHERE list. Try to indicate with the room name where it is, and make it readily accessible to the public. Furthermore, try to keep it slightly out of the way of farming zones and mark it with !MOB when reasonable. People don't want to see a lot of movement spam/mass murder when doing storytelling, and you have to be careful to not have NPCs all pile up on one side of the room.
