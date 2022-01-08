@@ -23,6 +23,10 @@ Vehicles may be loaded without an owner by using `wizload veh <vnum>`. If you wa
 
 You'll want to use a mortal (non-staff) character for testing out your new areas. Staff characters have extra perks and settings that interfere with proper testing. It's recommended to have your staff character online as well so you can simplify movement of your test character-- for example, `transfer <target>` will summon the target to you, or `teleport <target> <destination vnum>` will send them to the specified destination.
 
+## I'm done, what do I do now?
+
+Double check your own zone with audit <zonenum> command to see potential common issues. Then reach out to the head builder Wither, or Lucien if he is unavailable at the time.
+
 ## What if I have additional questions not answered here?
 
 Feel free to join our Discord server at https://discord.gg/bKBpvNj and ask there!
