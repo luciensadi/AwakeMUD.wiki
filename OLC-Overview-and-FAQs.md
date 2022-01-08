@@ -9,6 +9,10 @@ If you're running your own copy of AwakeMUD and have actual players, we highly r
 
 # FAQ
 
+## How do I get started?
+
+Contact the head builder, Wither. It may take them awhile to get back to you - it's a volunteer job and we're all in it for the fun.
+
 ## How do I load the things I've created?
 
 Rooms will already exist in the game-- once you finish editing, the room is there and accessible, and may be traveled to with `goto <vnum>`.
