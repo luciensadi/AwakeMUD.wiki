@@ -6,7 +6,9 @@ When formatting the helpfile title, try to pluralize and gerund to ensure that p
 
 The converse of this is this sequence of files:
 "PUYALLUP EAST" "EAST PUYALLUP" "E PUYALLUP" "PUYALLUP E" "CENTRAL PUYALLUP"
+
 "PUYALLUP W" "PUYALLUP WEST" "WEST PUYALLUP" "W PUYALLUP"
+
 "PUYALLUP" PUYALLUP
 
 If you searched for PUYALLUP you would get all three of these helpfiles. They were fixed by changing "PUYALLUP" PUYALLUP to PUYALLUP. When you search for the **FULL AND EXACT NAME** of a helpfile, you will only get that singular helpfile, regardless of how many terms it shares with other helpfiles.
