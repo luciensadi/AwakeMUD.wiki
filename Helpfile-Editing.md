@@ -26,3 +26,4 @@ EXAMPLE
 ^n
 See Also: ^WEXAMPLE^n, ^WEXAMPLETWO^n
 ```
+% is unusable in MUD in the helpfiles, as it will always add a slash.
