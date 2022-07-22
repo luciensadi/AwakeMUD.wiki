@@ -6,6 +6,7 @@
     * [[Staff Guides|Staff Guides]]
     * [[To-Do List]]
     * [[Manual Testing Guidelines]]
+    * [[Coder Tips]]
   * [[How to Write Elevators|Elevators]]
   * [[How to Write Apartments|The House File]]
   * [[PGHQ Guidelines]]
