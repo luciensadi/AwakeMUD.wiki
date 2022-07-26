@@ -1,4 +1,4 @@
-To edit a helpfile type HELPEDIT <exact and full title of the help file to edit> or HELPEDIT NEW. Helpfiles cannot be deleted, so if it is now redundant, rename the file to DEPRECIATED, DEPRECIATED1, etc - whichever name is currently not being used.
+To edit a helpfile type HELPEDIT <exact and full title of the help file to edit>, HELPEDIT DEPRECIATED, or HELPEDIT NEW. Helpfiles cannot be deleted, so if it is now redundant, rename the file to DEPRECIATED.
 
 When formatting the helpfile title, try to pluralize and gerund to ensure that players who use those versions of the word will be correctly pointed to the helpfile. Furthermore if it consists of a particularly long sequence of words or if there will be substantial overlap between other helpfiles, try to place the single word in quotation marks. A good example is "ARMOUR SETS" helpfile versus the ARMOR BALLISTIC IMPACT FORMFITTING FORM-FITTING helpfile.
 
