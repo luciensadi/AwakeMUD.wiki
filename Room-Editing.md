@@ -5,10 +5,10 @@ To make exits between rooms, it's easiest to use the `dig` command-- just `dig <
 ## The main `redit` menu:
 
 ### 1) Room Name
-This is the title of the room.
+This is the title of the room. We prefer that this is in sentence case, like `A room with a view` instead of `A Room with a View`.
 
 ### 2) Room Desc
-This is the room's description- it's what you see when you type LOOK.  This is overridden during the night by the night description (if one is set).
+This is the room's description- it's what you see when you type LOOK.  This is overridden during the night by the night description (if one is set). We recommend 3-6 lines here.
 
 ### 3) Night Desc
 This description overrides the room's main description at night.  This is an optional field.
@@ -36,17 +36,20 @@ These are the aliases of the exit. The first name is important- it shows up in t
 #### 4) Key vnum
 This is the vnum of the item that serves as the key. If no key vnum is entered, the default key (item number 0) will be used as the key for this door. Note that if no key is specified, the door cannot be bypassed– it will claim it does not have an electronic lock.
 
-#### 5) Door flag
-This lets you select the type of door on this exit. The types are as follows:
+#### 5) Door flags
+This lets you select the flags that apply to this exit. The flags are as follows:
 
-- No Door: Exit cannot be opened/closed.
-- Closeable Door: Exit can be closed/locked/bypassed.
-- Pickproof: Exit can be closed and locked but not bypassed.
-- Astrally-warded closeable door: Closeable door that projections cannot pass through.
-- Astrally-warded pickproof door: Pickproof door that projections cannot pass through.
+0) No door
+1) `Standard door`: Clears all other flags. It's just a door.
+2) `Pickproof`: Whether or not the door can be bypassed.
+3) `Warded`: Blocks astral projections if on.
+4) `Glass Window`: Can be looked through ("Through the window to the east, you see...")
+5) `Barred Window`: Can be looked through ("Through the bars to the east, you see...")
+6) `No Shooting Through`: Prevents firing through. Don't set this unless Vile or Lucien tells you to.
+7) `Strict Key Requirement`: You can only pass if you have the key and it's soulbound to you.
 
 #### 6) Lock Level
-This is the target number required to bypass the door.
+This is the target number required to bypass the door. Higher is harder.
 
 #### 7) Material Type
 This allows you to select the material the door is made of. This is used in breakage tests.
@@ -63,7 +66,7 @@ This is the TN to notice the exit. Zero means the door is not hidden.
 These allow you to specify custom strings to display when someone moves through the exit. For example, if the exit is a small hole in the eastern wall, you can put `"You contort yourself and squeeze through the hole in the wall."`, `"$n contorts $mself and squeezes through the hole in the eastern wall."`, and `"$n squeezes $mself out of the hole in the western wall."` respectively.
 
 #### x) Purge exit.
-Always use this to leave the menu if you do not want to keep the exit. Failing to do so will result in an exit leading to 'A Bright Light'.
+DESTROYS THE EXIT (but only this side of it). Always use this to leave the menu if you do not want to keep the exit. Failing to do so will result in an exit leading to 'A Bright Light'.
 
 ---
 
@@ -134,3 +137,6 @@ These three fields combine to form the dimensions of a room. Z is used for slouc
 
 ### m) Current / Fall rating
    This field only appears if a room is set up as a water room OR the room is flagged as a falling room. This number is the TN to swim / stop from falling in the room.
+
+### n) Staff Level Required to Enter
+   Should not be set. This is primarily used to create areas that only staff should be in, e.g. the game administration annex at 10000.
