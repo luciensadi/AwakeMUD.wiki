@@ -21,7 +21,7 @@ The rest of the string describes what the command does, and the parameters being
 
 # The Zone Command Editing Workflow
 
-Once you've `zswitch`ed to your zone, you can create a new zone command with `zedit add`. This will put you in an interface that allows you to specify your command type.
+Once you've `zswitch`ed to your zone, you can create a new zone command with `zedit add`. This will put you in an interface that allows you to specify your command type. Once you're satisfied, save your zone command. You can edit it in the future with `zedit <command number>`. The command number can be seen in `zlist`.
 
 ## Zone Command Types
 ```
@@ -45,3 +45,24 @@ n) NOTHING (does nothing; any command set to this will be deleted at next boot)
 ## Zone Conditionals
 
 ALWAYS always happens on reset. IF LAST only happens if the previous zone command succeeded. ONLY set spawn amount to -1 flag when used with IF LAST, because it does not respect count, which can lead to flood.
+
+## Quantities
+
+Most commands will allow you to specify a quantity, like "Load until this many are in the game". There are three modes that you can use:
+
+### Global Count
+The global count mode is specified with a positive number such as `1` or `5`. This counts all instances of the thing across the whole game and refuses to execute the command if the count is at or above your global count. For instance, if I set a key to spawn with global count 3, and players have squirreled away three copies already, the key will no longer load.
+
+### Room Count
+Room count mode functions like Global Count, but instead of counting across the game, it counts the number of the thing that are in the targeted room. It's good for placing stationary guards and other limited use cases, but should not be used for roaming mobs, as it is likely to act like the Unlimited flag due to them wandering away from the spawning room.
+
+To use the room count, subtract the desired quantity from -1. For example, if you want a room count of 1, the value is `-1 - 1 = -2`. For a count of 5, it's `-6`, for a count of 8 it's `-9`, etc.
+
+### Load Once and Never Again
+Load-Once is specified with `0`. This causes the thing to load exactly once at game startup and never be replaced until the game copies over or reboots.
+
+### Unlimited
+Unlimited loads are specified with `-1`. Unlimited really means unlimited, and the thing will spawn every time the zone resets. You almost never want to set unlimited unless you have a very good reason for it.
+
+## Command Repeats
+Certain commands can be repeated. This is a convenience feature, so instead of having to write the same command four times to have four identical mobs in a room, you can use the command repeat field to auto-repeat the command. Compatibility has not been tested with if-last commands, so you should avoid combining repeated commands with if-last statements.
