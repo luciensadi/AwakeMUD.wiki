@@ -1,9 +1,9 @@
 This WIP page will contain the most up-to-date information I have on building in AwakeMUD CE. If you see anything that's missing or needs updating, don't hesitate to let me know either on Discord or via an issue here!
 
 ## Table of Contents:
-- [[Welcome / Tips|Welcome & Tips]]
+- [[Welcome / Tips and Tricks|Welcome & Tips]]
+
 ### Style Guide
-- [[Thematic Elements of CE]]
 - [[Style Guide]]
 
 ### Technical Guide
