@@ -4,7 +4,7 @@ This section covers a few of the preconditions that a character needs in order t
 
 ## Character Setup
 
-First, you'll need to elevate your new builder to the appropriate staff level. For a new builder, we recommend level 2, so you would do `ADVANCE <target> 2`. Once this is done, you'll need to give them building permissions with `SET <target> OLC ON`.
+First, you'll need to elevate your new builder to the appropriate staff level. For a new builder, we recommend level 2 or 4, so you would do `ADVANCE <target> 2`. Once this is done, you'll need to give them building permissions with `SET <target> OLC ON`.
 
 ## Zone Setup
 
@@ -26,3 +26,7 @@ Your character's OLC permissions haven't been enabled, so the MUD is stopping yo
 > Whenever I try to use the OLC system, it tells me "OLC temporarily unavailable".
 
 Someone has turned off the OLC permissions on your MUD. Have any Immortal of Level 7 or higher type the 'OLC' command; this command globally enables or disables the OLC system. Make sure you check with your head immortal before doing this if you are on an active port with mortal players.
+
+## Tips
+
+If you're running your own copy of AwakeMUD and have actual players, we highly recommend that you run a second instance of the game as a builder's port, so changes and modifications take place out of players' sight. This allows you to only bring over areas that are completed, and also removes any possibility of the builders directly abusing their powers in-game.
