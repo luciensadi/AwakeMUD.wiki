@@ -1,6 +1,6 @@
 # Shadowrun
 
-A crazy, kind of wacky, mashup of traditional cyberpunk and high fantasy magic. Its real draw over other cyberpunk is the combination of a bit of hyper-violence slapstick with the normally gray, gritty, realistic tales of back-and-forth in the shadows.
+Shadowrun is a mashup of traditional cyberpunk and high fantasy magic, with space for both mirrorshades (gray, gritty, realistic) and pink-mohawk (bright, surreal, wacky) elements. Mix in a bit of corporate espionage, hyper-violence, and slapstick and you've got Shadowrun in a nutshell.
 
 You wanna have a flying pink mohawked mage dressed as a stripper while wearing high heels and shooting dual uzis? Sure, go ahead. You want to make a grim fellow who was a spy, running the shadows and keeping himself as bland black trenchcoat as possible while looking over his shoulder? Right, except it turns out he's a clone, and every weekend he goes bowling with an awakened shape-shifting rabbit on the lam from a science facility.
 
