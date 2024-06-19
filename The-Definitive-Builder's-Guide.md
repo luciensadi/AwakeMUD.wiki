@@ -8,7 +8,6 @@ This WIP page will contain the most up-to-date information I have on building in
 
 ### Technical Guide
 - [[OLC Overview and FAQs]]
-- [[Setting Up A Builder And Zone|Getting Started]]
 - [[Zone Editing (zedit)|Zone Editing]]
   - [[All About Zone Commands]]
 - [[Room Editing (redit)|Room Editing]]
@@ -27,3 +26,4 @@ This WIP page will contain the most up-to-date information I have on building in
 ### Extras:
 - [[Block Text Entry: Tips and Tricks]]
 - [[Affect Flags]]
+- [[(for game owners) Setting Up A Builder And Zone|Getting Started]]
