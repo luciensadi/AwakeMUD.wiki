@@ -34,6 +34,7 @@ Enter selection:
 7) This specifies the ID numbers of the low-privileged builders who are allowed to edit this zone. You must enter a list of exactly five numbers separated by spaces, with zeroes for blanks, like `123 88 0 0 0`.
 8) This specifies whether the zone is connected to the game world or not. Connected zones require higher privileges to edit; think of this like a safety bit to prevent low-privileged builders from altering the live game world.
 9) This toggles to indicate if a zone belongs to a player group.
+
 L) This locks the zone entirely so that non-editors can't see it. Used for secret projects and expansions that shouldn't be leaked ahead of time.
 
 Zones also allow you to specify [[zone commands|All About Zone Commands]], which are the mechanism that lets you specify the reset behavior of the zone.
