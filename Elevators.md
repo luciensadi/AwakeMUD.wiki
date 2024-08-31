@@ -15,7 +15,7 @@ Each two-number line below the elevator code designates a floor. Make sure the n
 - Second number is the vnum of the **shaft** that corresponds with this floor.
 - Third number is the numerical direction code that the door opens in (starts at 0 and goes clockwise). See bottom of this page for the list of directions.
 
-Remember to orient the elevator with the highest floor at top and the lowest at the bottom.
+**Remember to orient the elevator with the highest floor at top and the lowest at the bottom.**
 
 Example elevator file:
 ```
