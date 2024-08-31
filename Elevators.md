@@ -10,7 +10,7 @@ Each elevator has a single Elevator Line at the top of its entry that describes 
 - Fourth number is the lowest elevator floor available; -# for basement. All floors are counted up incrementally from here.)
 
 ### Floor Line: 
-Each two-number line below the elevator code designates a floor. Make sure the number of lines matches the number of floors in the elevator heading.
+Starting with the highest floor first, each two-number line below the elevator code designates a floor. Make sure the number of lines matches the number of floors in the elevator heading.
 - First number is the room vnum of the **landing** you'd like your elevator to stop at.
 - Second number is the vnum of the **shaft** that corresponds with this floor.
 - Third number is the numerical direction code that the door opens in (starts at 0 and goes clockwise). See bottom of this page for the list of directions.
