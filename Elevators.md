@@ -7,7 +7,7 @@ Each elevator has a single Elevator Line at the top of its entry that describes 
 - First number is the elevator car room vnum. 
 - Second number is (probably) the number of columns on the elevator button panel. 
 - Third number is the number of floors. 
-- Fourth number is the lowest elevator floor available; -# for basement. All floors are counted up incrementally from here.)
+- Fourth number is the lowest elevator floor available. 0 is ground, -1 or lower is B1 etc, positive numbers are those floors (e.g. 3 is floor 3). All floors are numbered incrementally upwards from this number.
 
 ### Floor Line: 
 Starting with the highest floor first, each two-number line below the elevator code designates a floor. Make sure the number of lines matches the number of floors in the elevator heading.
