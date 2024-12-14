@@ -53,7 +53,7 @@ Syntax: `medit <vnum>`.
    This field allows you to set the unarmed attack type of the NPC.  Explosive effects such as 'rocket' and 'grenade' may or may not have splash damage, depending on your MUD's build.  If they do, it is extremely advisable to NOT set explosive attack types.
 
 ### n) Skill Menu
-   Here you can give the NPC up to six skills that it will use when relevant. These skills are usually used to make the NPC better at combat or magic. The ARMED COMBAT skill is an NPC-only catch-all for all melee weapons, and the FIREARMS skill is an NPC-only catch-all for all projectile weapons.
+   Here you can give the NPC up to six skills that it will use when relevant. These skills are usually used to make the NPC better at combat or magic. **If you give your NPC a weapon, make sure you give it the appropriate skill.** (FIREARMS for all projectiles, ARMED COMBAT for all melee including bayonet). All killable NPCs should have at least one level of BRAWLING.
 
 ### o-p) Arrive Text / Leave Text
    This allows you to set the movement text of the NPC. This functions much like player-movement text.
