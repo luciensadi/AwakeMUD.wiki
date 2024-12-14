@@ -4,6 +4,8 @@ If this is your first time building on any MUD, we recommend [getting familiar w
 
 If you're already familiar with OLC systems, the Technical Guide section of [the Builder's Guide index](https://github.com/luciensadi/AwakeMUD/wiki/The-Definitive-Builder%27s-Guide) lists the currently-available editing tools. You can click into those headings for info on how to use each tool.
 
+Remember that you can `GOTO <vnum>` for any room you've built in your zone! This is a quick way of getting around.
+
 # Tips on Having a Successful Build
 
 ## Have a theme and a minimum viable area
@@ -30,7 +32,7 @@ This also applies to adding those extra nooks and crannies to areas. In our opin
 
 ## Audit often
 
-We've added an **AUDIT <zonenum>** command to the buildport that will run checks for common issues on your area. By running it early and often, you can adjust your build strategy to match what the game expects, saving you from going back and making many changes later.
+We've added an **AUDIT <zonenum>** command to the buildport that will run checks for common issues on your area. By running it early and often, you can adjust your build strategy to match what the game expects, saving you from going back and making many changes later. When you're *completely* done with your zone, you can `AUDIT SUBMIT` to flag it for official review.
 
 ## Clone is your friend
 
