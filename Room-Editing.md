@@ -20,7 +20,7 @@ Room Flags are flags that can be toggled to control the room's behavior in code.
 The Domain Type of a room is the Shamanic domain this room is located in. For more details, see [Domains].
 
 ### 6-f) Exits
-Exits are displayed as the vnum they connect to if they exist. Selecting one of these will put you into the exit editing menu (more on this below). If you want a door to be *closed*, you must set it with [zone commands](https://github.com/luciensadi/AwakeMUD/wiki/All-About-Zone-Commands).
+Exits are displayed as the vnum they connect to if they exist. Selecting one of these will put you into the exit editing menu where you can configure it to be a door, etc (more on this below).
 
 ---
 
@@ -34,7 +34,7 @@ This is the description of the exit, seen when you LOOK in the exit's direction.
 These are the aliases of the exit. The first name is important- it shows up in the interaction messages. Example: I open an exit with the namelist 'doors door double'.  The message printed is "You open the doors."
 
 #### 4) Key vnum
-This is the vnum of the item that serves as the key. If no key vnum is entered, the default key (item number 0) will be used as the key for this door. Note that if no key is specified, the door cannot be bypassed– it will claim it does not have an electronic lock.
+This is the vnum of the item that serves as the key. If you don't specify a key vnum or leave it at 0, the door will have no electronic lock and cannot be bypassed. If you want a bypassable door with no player-usable key (must be bypassed or broken), use vnum 998.
 
 #### 5) Door flags
 This lets you select the flags that apply to this exit. The flags are as follows:
@@ -47,6 +47,10 @@ This lets you select the flags that apply to this exit. The flags are as follows
 5) `Barred Window`: Can be looked through ("Through the bars to the east, you see...")
 6) `No Shooting Through`: Prevents firing through. Don't set this unless Vile or Lucien tells you to.
 7) `Strict Key Requirement`: You can only pass if you have the key and it's soulbound to you.
+
+Make sure you set the same flags on BOTH SIDES unless you have a good reason not to.
+
+Note that if you want a door to start as *closed*, you must set that with [zone commands](https://github.com/luciensadi/AwakeMUD/wiki/All-About-Zone-Commands). You only need one zone command per door -- no need to close both sides.
 
 #### 6) Lock Level
 This is the target number required to bypass the door. Higher is harder.
